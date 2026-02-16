@@ -1,0 +1,57 @@
+@import 'tailwindcss';
+
+@source '../../vendor/laravel/framework/src/Illuminate/Pagination/resources/views/*.blade.php';
+@source '../../storage/framework/views/*.php';
+@source '../**/*.blade.php';
+@source '../**/*.js';
+
+@theme {
+    /* Fonts */
+    --font-sans: 'Inter', ui-sans-serif, system-ui, sans-serif, 'Apple Color Emoji', 'Segoe UI Emoji', 'Segoe UI Symbol', 'Noto Color Emoji';
+    --font-heading: 'Fredoka', ui-sans-serif, system-ui, sans-serif;
+    --font-brand: 'Nunito', ui-sans-serif, system-ui, sans-serif;
+
+    /* Primary Colors (Coral Red) */
+    --color-primary-50: #FEF2F2;
+    --color-primary-100: #FEE2E2;
+    --color-primary-200: #FECACA;
+    --color-primary-300: #FCA5A5;
+    --color-primary-400: #F87171;
+    --color-primary-500: #EF4444;
+    --color-primary-600: #DC2626;
+    --color-primary-700: #B91C1C;
+    --color-primary-800: #991B1B;
+    --color-primary-900: #7F1D1D;
+    --color-primary-950: #450A0A;
+
+    /* Secondary Colors (Teal) */
+    --color-secondary-50: #F0FDFA;
+    --color-secondary-100: #CCFBF1;
+    --color-secondary-200: #99F6E4;
+    --color-secondary-300: #5EEAD4;
+    --color-secondary-400: #2DD4BF;
+    --color-secondary-500: #14B8A6;
+    --color-secondary-600: #0D9488;
+    --color-secondary-700: #0F766E;
+    --color-secondary-800: #115E59;
+    --color-secondary-900: #134E4A;
+    --color-secondary-950: #042F2E;
+
+    /* Accent Colors (Amber) */
+    --color-accent-50: #FFFBEB;
+    --color-accent-100: #FEF3C7;
+    --color-accent-200: #FDE68A;
+    --color-accent-300: #FCD34D;
+    --color-accent-400: #FBBF24;
+    --color-accent-500: #F59E0B;
+    --color-accent-600: #D97706;
+    --color-accent-700: #B45309;
+    --color-accent-800: #92400E;
+    --color-accent-900: #78350F;
+    --color-accent-950: #451A03;
+
+    /* Dark Colors (Slate) */
+    --color-dark: #0F172A;
+    --color-dark-alt: #1E293B;
+    --color-dark-light: #334155;
+}
