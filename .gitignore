@@ -25,4 +25,7 @@ Thumbs.db
 CLAUDE.md
 database/schema.sql
 doc/*
+.claude/
+QuickTicket_Report_Final.docx
+QuickTicket_Report_Final.txt
 

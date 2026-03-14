@@ -1,1111 +1,0 @@
-
-
-
-
-     Assignment Cover Sheet
-
-QualificationModule Number and TitleHD in Computing and Software EngineeringCSE5015/ Computing projectStudent Name & No.Assessor U.Tharushi Navodya fernando - KD/HDCSE/CMU/69/48
- H.M.C.T.K.Herath- KD/HDCSE/CMU/69/36
-M.M.S.Maheesha Ranathunga-KD/HDCSE/CMU/69/50
- A.L.Imasha Vihangika-KD/HDCSE/CMU/69/16
-S.kushadhini selvaraj - KD/HDCSE/CMU/69/38
-S.P.T.Oshadi Subasinghe - KD/HDCSE/CMU/69/52
-Mr. Gajindu BandaraHand out dateSubmission Date20 /01/202512/03/2025Assessment type
-Reports 6000 WordsDuration/Length of
-Assessment Type
-6 weeks from the Propsal submission DateWeighting of Assessment
-100%
-Learner declarationWe certify that the work submitted for this assignment is my own and research sources are fully acknowledged.
-Marks AwardedFirst assessor IV marks Agreed gradeSignature of the assessorDate
-
-FEEDBACK FORM
-INTERNATIONAL COLLEGE OF BUSINESS & TECHNOLOGY
-
-Module/Title: CSE5015
-Student:  	
-Assessor:	 
-Assignment: 
-
-
-
-
-
-
-
-
-
-
-TURNITIN REPORT
-
-
-
-
-ACKNOWLEDGEMENT
-We wish to convey our sincere gratitude towards all the individuals who contributed towards making the QuickTicket project successful. Sincere appreciation to our lecturer Mr. Gajindu Bandara and trainers who provided valuable advice and support during the development stage. We appreciate our team members too for their cooperation, whose tireless efforts and commitment towards this project facilitated its success. Last but not least, we would also like to thank our family and friends for their support and tolerance during this endeavor.
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-Table of Contents
-TURNITIN REPORT	3
-ACKNOWLEDGEMENT	4
-CHAPTER 01	7
-INTRODUCTION	7
-PROBLEM STATEMENT	7
-LITERATURE REVIEW	7
-PROPOSED SOLUTION	7
-PROJECT AIM	8
-Project Objectives	8
-FUNCTIONALITIES & NON FUNCTIONALITIES OF THE SYSTEM	8
-SOFTWARE DEVELOPMENT METHODOLOGY	9
-CHAPTER 2	10
-Feasibility Study Report	10
-Work breaks down structure	21
-RISK ANALYSIS	21
-CHAPTER 3	23
-Design of the system	23
-Database	24
-System Design	27
-UML Diagram	27
-User Interfaces / Navigations	30
-Wireframes	30
-Chapter 04	50
-Chapter 05	63
-Testing	63
-Testing Methodology & Justification.	63
-Test Plan	63
-Test case	64
-Tesk case	65
-Test Conclusion	91
-User Manual	92
-USER	92
-Admin	97
-Travel Provider	101
-Chapter 06	103
-References	106
-Appendix	107
-Computing Project Proposal Approval Sheet	107
-Requirement gathering evidence.	110
-
-
-
-
-
-
-
-
-
-
-
-
-
-CHAPTER 01
-INTRODUCTION
-QuickTicket is an innovative online bus ticket booking system designed to enhance passenger convenience and optimize operations for bus operators. It addresses common challenges such as long queues, limited booking flexibility, and lack of real-time availability by offering a user-friendly platform with secure transactions and real-time updates. Users can easily browse routes, check seat availability, and book tickets, while bus operators benefit from tools for managing schedules, routes, and seat availability, along with reporting features for improved efficiency. Prioritizing accessibility, Quick Ticket supports multi-device compatibility, multilingual interfaces, and secure online payments, making it a seamless and reliable solution for modern bus travel.
-PROBLEM STATEMENT
-The current bus ticketing systems are outdated, relying on manual processes that cause errors, delays, and long queues. Passengers face misinformation and last-minute schedule changes, leading to dissatisfaction. Transport operators struggle with resource mismanagement, scheduling conflicts, and revenue loss due to the lack of a centralized system. QuickTicket aims to solve these issues by providing an automated platform that simplifies bookings, enhances operational efficiency, and improves the overall travel experience.
-LITERATURE REVIEW
-The literature review examines bus ticket booking systems, their functionalities, technologies, and challenges. Platforms like RedBus and Busbud offer features such as seat selection, payment integration, and e-ticketing, improving efficiency over traditional booking methods. Key technologies include web development (HTML, CSS, JavaScript, PHP, Python), databases (MySQL, PostgreSQL, MongoDB), and cloud computing (AWS, Google Cloud). However, challenges like security risks, scalability issues, and UI concerns remain. The proposed QuickTicket system aims to address these gaps with real-time seat booking, admin dashboards, and notifications. Future trends such as AI chatbots, blockchain security, and IoT tracking are set to enhance online bus ticketing further.
-PROPOSED SOLUTION
-QuickTicket is a cutting-edge web-based application intended to offer a thorough and user-centric bus ticket booking system. The website offers a simple platform for users to search for buses, choose seats, and book online. Efficient bus and route management modules, real-time seat availability, secure payment processing, and complete monitoring features prove to be useful to administrators and transport providers. The solution's responsive technology ensures that it caters to diverse corporate requirements and offers the users a seamless and effective booking process.
-PROJECT AIM
-QuickTicket is a web platform designed to modernize public transportation by simplifying bus ticket booking and providing operators with advanced management tools. It offers a user-friendly interface for browsing schedules, booking tickets, and receiving real-time updates. With secure payments, dynamic seat selection, and personalized profiles, QuickTicket enhances efficiency, reduces manual workload, and improves customer satisfaction. It also promotes digital adoption, ensures accessibility for all passengers, and sets a new standard for innovation in public transportation.
-Project Objectives
-* Develop a user-friendly bus ticket booking platform.
-* Implement secure user authentication and profile management.
-* Create a bus and route management system for admins.
-* Build a real-time seat availability and e-ticket system.
-* Integrate a secure payment gateway (PayHere).
-* Develop an admin dashboard with booking and revenue reports.
-
-FUNCTIONALITIES & NON FUNCTIONALITIES OF THE SYSTEM
-Functionalities
-• User registration and authentication.
-• Route and bus search with filtering by service type, price, and availability.
-• Real-time seat selection and booking with payment integration.
-• Admin panel for user management, analytics, and reporting functionality.
-• Travel provider panel for setup of schedules, bus management, and profile setup.
-• Booking confirmation, update, and cancel notification system.
-Non-Functionalities
-• Performance: The system will handle high traffic without latency.
-• Security: User data and transactions will be protected by encryption and role-based access control.
-• Usability: The system will be easy to use, with easy-to-follow directions and intuitive design elements.
-• Scalability: The architecture will support future expansion, such as additional features or integration with other forms of transportation.
-SOFTWARE DEVELOPMENT METHODOLOGY
-The Agile development methodology will be used in the creation of QuickTicket. Agile is best suited for this project since it supports iterative development, adaptability in reacting to changes, and regular feedback from stakeholders. This method guarantees that the platform can change according to user requirements and new trends, offering an ever-improving product. By using sprints, the development team can focus on delivering functional increments of the system with frequent testing and refinement to meet project goals effectively.
-
-
-
-
-
-
-
-
-
-
-
-CHAPTER 2
- Feasibility Study Report
-Feasibility study is a major phase in determining the feasibility of QuickTicket web application, an online bus ticket reservation and booking system. The study gives a promise that the project meets business objectives as well as technical requirements at its current level of development.
- 1. Technical Feasibility
-Technical feasibility test determines the existence of needed resources, technology, and manpower to develop QuickTicket successfully. Backend is accomplished through Laravel (PHP), frontend implementation is done with Vue.js, and database is handled by MySQL to make the system scalable, secure, and efficient. The team has four experienced people consisting of a Project Manager, Full-stack Developer, UI/UX Designer, and QA Engineer. The available infrastructure, including computer hardware, servers, and stable internet connectivity, supports the ongoing development and deployment of the project.
-2. Economic Feasibility
-Financial viability assesses economic costs of QuickTicket. The estimated cost of development still continues to be Rs. 600,500.00, with design, development, testing, and deployment included. Maintenance of deployment costs must be negligible. The revenue model of booking charges, alliance, and adverts still remains a fine strategy for making a guaranteed ROI within a fast time.
-3. Operational Feasibility
-Operational feasibility looks at the ease of interfacing the system with bus operators and responding to passenger needs. QuickTicket will be interfaced with existing bus management systems in order to provide real-time schedules and confirmations of booking. Comprehensive training programs and backup plans are being planned for smooth transition, thus encouraging mass acceptance and optimum operation.
-4. Legal Feasibility
-Legal compliance ensures that QuickTicket is compliant with relevant laws and industry regulations. The site upholds maximum concern for data protection and security as required by the law such as GDPR and general e-commerce regulations. The coders are actively engaged in fixing legal problems, including intellectual property rights, payment security online, and compliance with regulation, in order to circumvent resulting threats.
-5. Scheduling Feasibility
-Schedule feasibility is co-coordinating the project schedule to meet development goals. Development is on a phased approach methodology with clearly defined milestones and deliverables. Progress is being monitored and on-time completion ensured with the application of a Gantt chart in the form of a formal project plan.
-Conclusion
-As per the initial feasibility report, QuickTicket remains a viable project. It still needs to meet technical, economic, operational, and legal requirements as well as project deadlines. Ongoing development is currently in progress as expected with great chances of enhancing bus ticket reservation activities as well as enhancing the convenience of the users. The project should be allowed to go on developing and then implementing. 
-
-Requirement Gathering
-Google Forms
-As part of the interim requirement gathering process, Google Forms were used to capture preliminary data from potential users of the QuickTicket web application. Through this method, the project team was able to effectively test user expectations, behavior, and preferences. The survey raised major issues that addressed:
-• Preferences in Reserving Tickets: The users were asked about their current practice in booking bus tickets (e.g., ticket counter, phone, internet) and what they prefer to use in the future.
-• Transaction Method Preferences: Asking about preferred transaction methods, like credit/debit cards, mobile payment, and online gateways.
-• Interface Design Preferences: The users' inputs were received on design liking, navigation friendliness, and overall user experience expectations.
-• Platform Accessibility Preferences: Users provided inputs on which devices they make bookings for ticketing most of the time (smartphone, tablet, desktop) so they can be device-compatible.
-•  Challenges with current booking systems: Users were facing challenges with existing booking systems with slow loading time, complex user interfaces, and lack of timely feedback.
-Data collected from Google Forms during initial stages was effective, guiding the decision-making towards early-stage design and development for the QuickTicket platform.
-
-                          	
-Proof
-
-Survey Insights on Bus Ticket Booking and Payment Preferences:
-For booking bus tickets, there is a divided preference for the website and the mobile application, with 57.1% of the respondents making use of either. This implies that both channels are being utilized for convenience and accessibility. With regards to the favored method of payment for e-commerce transactions, 71.4% of the respondents use credit/debit cards, while 28.6% utilize mobile payments. This shows that credit/debit cards remain the most popular means for online purchases, with mobile payments being the less popular option among consumers.
-
-
-
-
-
-
-
-Insights into User Experience with Current Online Bus Booking Systems
-The image offers valuable information on the user experience of current online bus booking systems. When asked how easy it is to use the system, 50% of the participants responded that it is "Good," 37.5% responded that it is "Neutral," and 12.5% responded that it is "Great." However, there are some issues that still persist. Slow site loading, payment issues, and bad customer service were regarded as the most critical issues, each affecting 25% of the respondents, while 12.5% mentioned difficult-to-use websites. Surprisingly, 50% of the respondents experienced all these issues. In terms of reliability, 62.5% of the customers have not experienced failed transactions or booking errors, but 37.5% have experienced them.
-These results suggest that although the current systems are generally user-friendly, there are extremely crucial pain points with regard to slow performance, payment problems, and customer support issues. The large percentage of users who encounter transaction failures evidently demonstrates the need for more reliable booking systems. Through the elimination of the aforementioned problems, the QuickTicket system can improve overall performance, automate payments, and ease customer support, leading to a smoother and more user-friendly experience that boosts customer satisfaction and loyalty.
-
-Observations
-To gain firsthand insights into the challenges and behaviors of bus passengers and operators, observational studies were conducted. These observations provided valuable data that contributed to refining the QuickTicket platform.
-Key Observations:
-* Current Booking Processes: The project team analyzed both manual and digital booking processes at bus stations and online. This involved studying user interactions with existing systems, identifying difficulties faced, and noting inefficiencies in the workflow.
-
-
-
-
-* User Interaction with Existing Platforms: Observations were made on how users navigate current bus booking websites and applications. Special attention was given to areas where users encountered difficulties or expressed frustration, highlighting usability issues that needed to be addressed in QuickTicket.
-
-* Operational Challenges: The study also examined the day-to-day operations of bus companies, particularly their management of bookings, schedules, and customer interactions. Insights gained from these observations helped in understanding administrative requirements such as real-time seat availability updates and optimized schedule management.
-
-The findings from these observations played a crucial role in shaping the development of QuickTicket. By identifying and addressing real-world challenges, the project team ensured that the platform would enhance efficiency, improve the user experience, and meet the needs of both passengers and operators.
-
-Gathered Information from Requirement Gathering (Google Forms & Observations)
-1. Google Forms Survey
-The survey conducted via Google Forms provided valuable insights into user expectations, preferences, and common pain points in current bus booking systems. Below is a summary of the key findings:
-Preferred Booking Methods:
-* The majority of respondents currently book tickets in-person or over the phone but prefer online booking for convenience.
-* A strong preference was noted for digital platforms, citing faster and more efficient booking.
-
-
-
-Payment Preferences:
-* Most users preferred credit/debit cards and mobile payments for online transactions.
-* There was significant interest in integrating modern payment gateways like PayHere to provide diverse payment options.
-
-User Interface Expectations:
-* Users emphasized the importance of a simple and intuitive interface, expressing frustration with cluttered or confusing designs in existing platforms.
-* A clean layout with clear bus options, streamlined navigation, and an intuitive booking process was highly preferred.
-
-Device Usage:
-* The majority of users book tickets using smartphones, followed by desktops and tablets.
-* This highlighted the need for a fully responsive platform that works efficiently across different devices.
-
-Pain Points in Existing Systems:
-* Slow loading times and confusing booking processes were two of the most common complaints.
-* Users found it difficult to access real-time seat availability and schedules.
-* Other issues included poor customer support and frequent payment failures, leading to incomplete bookings and frustration.
-* 
-2. Observational Findings
-Observational studies conducted by the project team provided in-depth insights into operational challenges and user behaviors.
-
-
-Observing Current Booking Processes:
-* Many users still rely on manual booking at bus stations, which is slow and error-prone, especially during peak hours.
-* Common issues included long queues, lack of real-time seat information, and booking errors.
-
-User Interaction with Existing Platforms:
-* Users struggled with unclear interfaces, poor mobile responsiveness, and lack of real-time updates on existing platforms.
-* Many users abandoned the booking process due to complex navigation and multiple steps required to complete a reservation.
-
-Operational Challenges:
-* Bus operators faced difficulties in managing schedules, tracking seat availability, and handling customer inquiries in real-time due to outdated systems.
-* Lack of automated booking led to double bookings, especially when handling both online and manual reservations.
-* Inefficient reporting tools made it difficult for operators to track performance metrics and optimize services.
-
-2. QuickTicket Solutions to Address Identified Issues
-Based on these findings, the QuickTicket web application will implement the following solutions:
-1. Online Booking Integration - Replace in-person and phone bookings with a user-friendly online system.
-2. Diverse Payment Options - Integrate modern payment gateways like PayHere to support credit/debit cards and mobile payments.
-3. Intuitive Design - Develop a clean, easy-to-navigate interface that enhances the user experience.
-
-4. Mobile-First Approach - Ensure the platform is optimized for mobile devices, reflecting the majority of user preferences.
-5. Real-Time Updates - Provide real-time seat availability and schedule updates, improving efficiency.
-6. Improved Customer Support - Implement efficient customer support options to quickly resolve user issues.
-7. Automated Booking Management - Reduce manual errors and double bookings with an automated system.
-8. Efficient Scheduling & Reporting - Offer tools for better bus schedule management, seat availability tracking, and performance monitoring.
-
-These enhancements will significantly improve the user experience, streamline operations, and resolve key pain points in existing bus booking systems.
-Resource Identification
-The QuickTicket project relies on three key resource types: hardware, software, and human resources. For hardware, four high-performance laptops are essential to support development activities. The software requirements include Laravel Herd, Visual Studio Code, and web browsers like Chrome and Edge to facilitate coding and testing. The project team consists of a Project Manager, a Full-Stack Developer, a UI/UX Designer, and a QA Engineer, each playing a crucial role in ensuring the project's success through their specialized expertise.
-
-Work breaks down structure 
-
-
-RISK ANALYSIS 
- 1. Missed Deadlines:
-Probability of missing deadlines due to unforeseen problems. Mitigation is to set internal deadlines prior to the official timeline and schedule completion one week ahead of time.
-2. Code Bugs and Problems:
-Probability of bugs hindering development. Mitigated by having a comprehensive testing plan with continuous testing to identify and correct issues early.
-3. Not Meeting User Expectations:
-Risk of the end product failing user specifications. Mitigated by conducting regular user feedback sessions and keeping backup design solutions to allow for quick changes.
-4. Lower Productivity or Team Problems:
-Risk of lower productivity or team problems. Managed by vigilant monitoring of progress, re-tuning workloads, and prioritizing important features if necessary.
-5. Third-Party Payment Gateway Failure:
-Possible disruption due to payment gateway downtime. Mitigated by having backup payment solutions and having contingency arrangements with multiple providers.
-6. Server Downtime or Performance Issues:
-Server downtime risk to user experience. Mitigated by redundant server design, backups, and cloud-based auto-scaling for performance during peak traffic.
-7. Security Breaches or Data Leaks:
-Risk of security breaches compromising information. Controlled by periodic security audits, rigorous encryption, and an emergency response plan for quick incident resolution.
-
-
-
-
-
-
-
-
-CHAPTER 3
-Design of the system
-Architecture diagram 
-
-
-
-
-
-
-
-
-
-
-
-
-Database
-ER Diagram
-
-
-
-
-
-
-
-
-
-
-
-
-EER Diagram
-
-
-
-
-
-
-
-
-
-
-
-System Design
-UML Diagram
-Use Case Diagram
-
-
-
-
-
-
-
-
-Class Diagram
-
-The class diagram outlines the system's structure, showing classes like User, Admin, Provider, Bus, Bus Type, Booking, Notification, Payment, Seat Booking, Review  and Schedule, with their attributes, methods, and relationships.
-Sequence Diagram
-
-The sequence diagram shows the interactions between users, admins, travel providers, and the system for logging in, searching bus and schedule, making bookings, processing payments, managing buses, and generating e-tickets.
-User Interfaces / Navigations
-Wireframes
-Main Menu
-
-
-
-Customer
-Customer registration
-
-
-
-
-
-
-
-Customer Login
-
-
-
-
-
-
-
-
-
-Customer Dashboard
-
-
-
-
-
-
-
-
-
-Available Schedules
-
-
-
-
-
-
-
-
-Seat Booking
-
-
-
-Complete Payment
-
-
-
-
-
-
-
-Travel Provider
-Provider registration
-
-
-
-
-
-
-
-Provider Onboarding
-
-
-
-Login
-
-
-
-
-
-
-Provider Dashboard
-
-Manage Buses
-
-Add Buses
-
-
-
-
-Manage Schedules
-
-
-
-
-
-
-
-
-
-
-Add New Schedule
-
-
-
-
-
-
-Available Schedule
-
-
-
-
-
-
-
-
-Edit Provider Profile
-
-
-Admin
-Login
-
-
-
-
-Admin Dashboard
-
-
-Manage Providers
-
-Manage Route
-
-Add Routes
-
-
-Manage Location
-
-Add Location
-
-Chapter 04
-
-
-
-Deep navy is the primary color for stability and trust in the QuickTicket color scheme, which has been carefully chosen to represent dependability and simplicity. Light gray and beige work well together to provide warmth, while different blue accents draw attention to interactive features. QuickTicket's dedication to easy trip booking is in line with this unified color scheme, which guarantees a contemporary, user-friendly experience.
-
-
-
-
-
-
-
-
-1. Search and Filter Functionality
-* Explanation: Users can use the search function to find available buses using various parameters, including date and location.
-
-
-
-
-
-
-
-
-
-
-2. Booking and Payment Integration
-* Explanation: After selecting their preferred bus, users can easily purchase their e-tickets and make payments all from a single platform.
-
-  
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-3. User Account Management and Booking History
-* Explanation: Users have the ability to view reservations and change personal information before managing reservations by registering an account.
-
-
-
-
-
-
-
-Sheet Booking
-
-
-
-Notification
-
-
-
-Sending notification when the payment is done
-
-
-
-
-Generate e-ticket
-
-
-Manage Schedules
-
-
-Search for the available bus
-
-
-
-
-Database 
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-Chapter 05
-Testing
-Testing Methodology & Justification.
-Testing methodology - Agile Testing Methodology
-The Agile Testing Methodology is the ideal choice for testing the QuickTicket online bus booking and ticket reserving platform because it perfectly complements the Agile development process you've adopted. It promotes collaboration, flexibility, and quick adaptation to changes, which are essential for delivering a seamless booking experience. Agile Testing allows testing activities to be integrated into each sprint, ensuring that the platform meets customer expectations, remains responsive to changing requirements, and addresses issues promptly. This approach helps maintain a high level of quality, usability, and reliability, aligning with the platform's goal of providing a smooth and efficient booking experience for users.
-
-Test Plan
-Case NumberTest Case DescriptionCase Number 01Verify user register process works properly.Case Number 02Verify user login process works properly.Case Number 03Verify user login process works properly.Case Number 04Verify the system identifies the correct username and wrong passwordCase Number 05Verify the system identifies the wrong username and correct passwordCase Number 06Can update the user profileCase Number 07Search BusesCase Number 08Verify that the provider search bus process works properly.Case Number 09To book a busCase Number 10To get information about my bookings.Case Number 11To check the user booking payment done by PayHere.Case Number 12Testing the login process for the admin is working as expected.Case Number 13Approval of requests from providersCase Number 14Add routes to system Case Number 15Testing the registration process for the provider is working as expected.Case Number 16Verify user login process works properly.Case Number 17Verify user login process works properly.Case Number 18Verify provider added new bus process works properly.Case Number 19Verify provider added new bus process works properly.Case Number 20Verify provider added schedule process works properly.Case Number 21Verify provider added bus process works properly.Case Number 22Update the provider profileCase Number 23Verifey manage schedule delete
-
-
-
-Tesk case
-Customer
-No. of the test case1Purpose of the test caseVerify user register process works properly.The test case dataName - Tharushi Navodya, Email -tharushi123@gmail.com
-Address -kandy, Password - Tharushi123123
-User type = customer Requirement outcomeRegistered successfullyObtained outcomeRegistration success and can log into home pageScreenshot
-
-Status Test case passed.
-
-
-
-No. of the test case2Purpose of the test caseVerify user register process works properly.The test case dataName - Tharushi Navodya
-Email -tharushi123@gmail.com
-Address -kandy
-Password - Tharushi123123Requirement outcomeRegistered failedObtained outcomeThe email has already been taken.The password field confirmation does not matchScreenshot
-
-
-Status Test case passed.
-
-No. of the test case3Purpose of the test caseVerify user login process works properly.The test case dataEmail -sihali@gmail.com
-Password - sihali1234Requirement outcomeLogin to the Customer dashboardObtained outcomeLogged in successScreenshot
-
-
-Status Test case passed.
-
-No. of the test case4Purpose of the test caseVerify the system identifies the correct username and wrong passwordThe test case dataEmail -chinthika@gmail.com
-Password - 123456rbjRequirement outcomeLogin failObtained outcome"These credentials do not match our records"Screenshot
-
-Status Test case passed.
-
-No. of the test case5Purpose of the test caseVerify the system identifies the wrong username and correct passwordThe test case dataEmail -chin@gmail.com
-Password - 123456rtyuRequirement outcomeLogin failObtained outcome"These credentials do not match our records"Screenshot
-Status Test case passed.
-
-
-
-
-
-
-No. of the test case6Purpose of the test caseCan update the user profileThe test case dataName -piyumi kavindya, Email -piyumi@gmail.com
-Phone number - 0765781398, Address - colombo
-
-Updated  user name
-Name -piyumi kavindya fernandoRequirement outcomeprofile updated successfully Obtained outcomeUpdated the profile information.Screenshot
-
-
-
-Status Test case passed.
-
-No. of the test case7Purpose of the test caseSearch BusesThe test case data-Requirement outcomeList of buses in the systemObtained outcomeBus list with available schedule Screenshot
-
-
-
-
-
-Status Test case passed.
-
-No. of the test case8Purpose of the test caseVerify that the provider search bus process works properly.The test case data Bus details Requirement outcomeBus Search Fail Obtained outcome"Please select an item in the list "Screenshot
-Status Test case passed.
-
-No. of the test case9Purpose of the test caseTo book a busThe test case data-Requirement outcomeBooking successfulObtained outcomeSuccess adding Screenshot
-
-
-
-
-
-Status Test case passed.
-
-
-
-
-No. of the test case10Purpose of the test caseTo get information about my bookings.The test case data-Requirement outcomeBooking detailsObtained outcomeList of bookings I didScreenshot
-
-
-
-Status Test case passed.
-
-
-
-
-
-
-No. of the test case11Purpose of the test caseTo check the user booking payment done by PayHere.The test case dataBooking 1Requirement outcome"Payment Successful"Obtained outcomeGet the payment successful message.Screenshot
-
-
-  
-
-
-
-Status Test case passed
-Admin
-No. of the test case12Purpose of the test caseTesting the login process for the admin is working as expected.The test case dataEmail - tharushi@gmail.com
-Pw - tharushi@123Requirement outcomeLogin successfulObtained outcomeAdmin dashboard displayed.Screenshot
-
-
-Status Test case passed.
-
-
-No. of the test case13Purpose of the test caseApproval of requests from providersThe test case dataStatus = active Requirement outcome"providers requests are accepted "Obtained outcomeProviders requested approved and Providers can log in to their dashboard Screenshot
-
-
-
-Status Test case passed.
-No. of the test case14Purpose of the test caseAdd routes to system The test case dataAdd colombo kandy routeRequirement outcomeSuccessfully updated route addedObtained outcomeRoutes added to the system and view details Screenshot
-
-
-
-Status Test case passed.
-
-Provider
-No. of the test case15Purpose of the test caseTesting the registration process for the provider is working as expected.The test case dataName - imasha chinthika
-Email -imasha@gmail.com
-Address -jaffna
-Password - imasha1234
-User type = provider Requirement outcomeRegistration sucessfully Obtained outcomeRegistration Successfully and display provider onboarding.after enter the provider onboarding details, waiting for admin approvalScreenshot
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-Waiting for the admin approval 
-
-
-
-
-
-
-
-Status Test case passed.
-
-No. of the test case16Purpose of the test caseVerify user login process works properly.The test case dataEmail -imashachinthika@gmail.com
-Password =imashachinthikaRequirement outcomeLogin successfully Obtained outcomeLogin successfully and display provider dashboard Screenshot
-
-
-
-Status Test case passed.
-
-
-No. of the test case17Purpose of the test caseVerify user login process works properly.The test case dataEmail -imashachinthika@gmail.com
-Password =imashachinthika13344Requirement outcomeLogin failed Obtained outcomeThese credentials do not match our records Screenshot
-
-Status Test case passed.
-
-
-
-
-
-No. of the test case18Purpose of the test caseVerify provider added new bus process works properly.The test case dataBus details Requirement outcomeNew bus added  Successfully Obtained outcomeBus added succefully Screenshot
-
-Status Test case passed.No. of the test case19Purpose of the test caseVerify provider added new bus process works properly.The test case dataBus details Requirement outcomeNew bus added  Successfully Obtained outcomeBus added succefully Screenshot
-
-Status Test case passed.No. of the test case20Purpose of the test caseVerify provider added schedule process works properly.The test case dataSchedule details Requirement outcomeAdded new schedule Obtained outcomeSchedule created successfully Screenshot
-
-
-Status Test case passed.
-
-No. of the test case21Purpose of the test caseVerify provider added bus process works properly.The test case data Bus  details Requirement outcomeSchedule added fail Obtained outcome"Please fill out this field "Screenshot
-Status Test case passed.
-
-No. of the test case22Purpose of the test caseUpdate the provider profileThe test case dataCompany name= Imasha company 
-Business registration numbers =002
-Contact Numbers=0756745673
-Business address =Jaffna 2
-Company description =good company
-
-Edit the company name 
-Name = imasha ABC company Requirement outcome"provider profile edit succefully " Obtained outcomeProvider profile updated Screenshot
-
-Status Test case passed.
-
-No. of the test case23Purpose of the test caseVerifey manage schedule deleteThe test case data-Requirement outcome"Delete successfully" Obtained outcomeSchedule deleted successfully.Screenshot
-Status Test case passed.
-Compatibility Test
-Chrome
-
-
-Firefox
-
-
-
-Edge
-
-Responsiveness
-Tab
-Home
-
-Mobile
-Home
-
-
-Test Conclusion
-The testing phase of the QuickTicket platform demonstrated that the system performs effectively in providing a seamless and user-friendly bus booking experience. Key functionalities such as search and filter options, booking and payment integration, user account management, and responsive design across devices operated smoothly, with minimal issues encountered during testing. 
-
-User Manual
-Customer 
-
-1. Access the Sign-Up Page
-o Navigate to the QuickTicket website and click on the "Sign Up" option.
-2. Enter Your Details
-o Name: Type your first name into the provided text box.
-o Email: Input your valid email address.
-o Address - input your address 
-o Password: Create a secure password.
-o Confirm Password: Re-enter your password for confirmation.
-o User type - select user type
-3. Agree to Terms and Conditions
-o Check the box to agree to QuickTicket's terms and conditions, as well as the privacy policy.
-
-4. Register
-o Click the "Register" button to create your account.
-5. Already Have an Account?
-o If you already have an account, click the "log in" link to log in.
-o Then you get the below page.
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-o After you register you get the home page.
-
-
-
-
-
-
-
-
-
-My Bookings
-
-
-Customers need to select routes and departure date to book bus
-After selecting the details, click "search buses." 
-
-
-o In this you can see all the bus schedules
-o When you click the "book now" button you will be able to do the payment.
-
-
-
-
-o Then you can click "pay now with here !" button to pay for the booking from the Payhere and continue the process.
-
-
-
-
-
-
-
-
-
-
-
-
-Profiles 
-o In profiles page you can see the details of yourself.
-o There you can edit your details and add a new profile picture to your profile.
-
-
-
-
-
-
-
-
-
-
-
-
-Admin
-First admin wants to type correct email and password.
-Then admin dashboard will appear
-
-
-o When you log in to the admin Dashboard, you can see Dashboard, providers, routes, ,locations,
-
-* When you click the providers .admin can approve providers requests (status =active)
-
- 
-* When you go to the route management admin can add new route with their details 
-
-
-* When you click the location. admin can add new location with  details 
-
- 
-
-
-
-
-
-
-
-
-
-
-
-Provider
-o When you log in to the Travel Provider Dashboard you can see Dashboard, manage Buses,  manage schedule and company profile in the left side.
-
-
-
-
-
-
-
-
-
-
-
-
-
-o As well Provider can add new buses to the system by clicking the "Add New bus" button.
-
-
-
-
-
-
-
-o As well Provider can add new schedule to the system by clicking the "Add New schedule" button.
-
-
-
-
-
-
-
-
-
-Chapter 06
- Limitations for the Project
-1. Time Management
-It is troublesome to finish the bus booking system on time. As there is much to do, postponing any segment can cause the whole project to fall behind, so time must be controlled effectively.
-2. Resource Allocation
-Since there are only four members in the team, it is challenging to divide work equally among design, development, and testing. It is essential to assign proper tasks to each individual and keep them on track to avoid delays.
-3. Payment Gateway Integration
-PayHere or Stripe payment integration is not straightforward and requires time to configure properly. Working with these services and making sure that everything works securely and smoothly may entail extra effort.
-4.Security Implementation
-Ensuring a secure platform, especially for payment and user information, takes time and skill. Adding features like encryption and secure logins can be complicated and must be thoroughly tested.
-5. Scalability and Performance
-Making sure the system has the capacity to handle future users and traffic is critical. Planning for growth takes extra effort to ensure the platform doesn't slow down or crash as it expands.
-6. Cross-platform Compatibility
-Making sure that the platform works well across all devices and browsers (including phones, tablets, and computers) takes a lot of testing. This adds to the project time and complexity. 
-
- 
-Lessons Learned.
-1. Importance of Clear Requirements
-Having clear instructions on what the system must do at the start is important. This avoids misunderstandings and keeps the project on the right track.
-2. Time Management is Key
-Time management is essential. Breaking up the project into smaller tasks and giving deadlines for each avoids delay and keeps everything going smoothly.
-3. Early Testing Avoids Larger Problems
-Testing the system early and often detects issues before they become larger problems. It saves time and effort later to resolve small issues early.
-4. Communication is Key
-Talking to the team regularly makes sure that everyone knows what is happening. It solves problems quickly and avoids misunderstandings.
-5. Design for Scalability from the Start
-It is important to design for the system to be capable of handling additional users in the future. Thinking about this ahead of time saves headaches down the road when the system grows.
-6. Focus on User Experience
-Making the system easy to use in the first place keeps customers happy. Listening to them and fine-tuning the design based on their needs makes the system better for everyone.
- Future Recommendations.
-1. Roll Out Advanced Search Filters
-Implement more sophisticated search filters such as amenities (air conditioning, Wi-Fi), bus ratings, and reviews to facilitate easy finding of the best travel options.
-2. Roll Out a Mobile App
-Roll out a mobile app for Android and iOS to provide users with an easier, convenient way of booking tickets, receiving notifications, and making payments on the go.
-3. Expand Payment Options
-Offer other payment methods like digital wallets (e.g., Google Pay, Apple Pay) to give users more flexibility and improve their experience.
-4. Offer Multilingual Support
-Offer the platform in multiple languages to attract a larger audience and simplify it for users from different regions.
-5. Regular Security Updates
-Regularly update security features to protect user data and payment information. Use the latest encryption and security features to stay ahead of threats.
-
- 
-Conclusion
-Lastly, the development of the QuickTicket system has provided valuable lessons and learnings that will guide its future development and improvement. Through focus on simple requirements, effective time management, regular testing, and open communication, the project has laid a solid ground for a user-friendly bus booking website. The discovered limitations and problems identify areas for future observation, and upcoming recommendations such as installing enhanced search filters, developing a mobile application, and adding more payment options will improve user satisfaction and experience even more. In addition, a focus on security and multilinguality will keep the platform competitive and accessible to the world. Overall, QuickTicket is well positioned to innovate and meet travelers' needs and set the trend for further success in the era of digital transport.
-
-
-
-
-References
-Anon., n.d. busseat. [Online] 
-Available at: https://busseat.lk/
-[Accessed 17 August 2024].
-Anon., n.d. flixbus. [Online] 
-Available at: https://global.flixbus.com/
-[Accessed 19 August 2024].
-Anon., n.d. redbus. [Online] 
-Available at: https://www.redbus.in/travels/international-tourist-center
-[Accessed 18 August 2024].
-Anon., n.d. sltb.eseat. [Online] 
-Available at: https://sltb.eseat.lk/
-[Accessed 17 August 2024].
-geeksforgeeks, 2024. geeksforgeeks. [Online] 
-Available at: https://www.geeksforgeeks.org/what-is-agile-methodology/
-[Accessed 19 August 2024].
-
-
-
-
-
-
-
-
-
-
-
-Appendix 
-Computing Project Proposal Approval Sheet
-HD in Computing & Software Engineering
-CSE5015 Computing Project Proposal Approval Sheet
-Student Use only.
-Group NameGroup 6Attempt No01Title of the projectOnline Bus Ticket Booking  PlatformSystem platform Web Application                           TechnologyHTML, CSS, Laravel, PHP, Herd, MySQLProgramming methodologyObject Oriented Analysis and Design MethodologySDLC Agile Model
-Student NoKD/HDCSE/CMU/69/16Full NameImasha  VihangikaRoles & Responsibilities.
-Back-end Developer
-* Design, implement, and maintain databases to store application data.
-* Optimize queries and ensure efficient data retrieval.
-* Implement security measures like encryption, authentication, and authorisation to protect sensitive data and prevent attacks
-Student NoKD/HDCSE/CMU/69/36Full NameChinthika HerathRoles & Responsibilities.
-Frontend Developer
-*  Convert designs into interactive web pages using HTML, CSS, and JavaScript.
-* Make websites work well on desktops, tablets, and mobile devices.
-* Make websites work well on desktops, tablets, and mobile devices.
-* Work with designers to implement UI and with backend developers for integration.Student NoKD/HDCSE/CMU/69/48Full NameTharushi FernandoRoles & Responsibilities.
-Project Manager
-* Planning and Scheduling
-* Risk Management
-* Quality Assurance
-* Continuous ImprovementStudent NoKD/HDCSE/CMU/69/52Full NameOshadi SubhasingheRoles & Responsibilities.
-System architect 
-* Designing System Architecture
-* Defining Technology Stack
-* Ensuring Scalability and Performance
-* Integration and Interoperability
-Security and ComplianceStudent NoKD/HDCSE/CMU/69/50Full NameMaheesha RanathungaRoles & Responsibilities.
-Database administrator
-* Database Design and Implementation
-* Database Installation and Configuration
-* Data Backup and Recovery
-* Performance Tuning and Optimization
-* Monitoring and Maintenance
-* Database Compliance and Governance
-Student NoKD/HDCSE/CMU/69/38Full NameKushadini SelvarajRoles & Responsibilities.
-Business analyst 
-* Requirement Gathering
-* Requirement Analysis and Documentation
-* Functional and Non-Functional Requirements Definition
-* Stakeholder Communication and Management
-* Risk Assessment and MitigationOfficial use only.
-
-Approval Status: Approved / Rejected
-Date of the Status: ................................
-
-
-I. Requirement gathering evidences
-
-
-
-
-
-
-
-
-
-
-
-Requirement gathering evidence.
-
-
-
-
-CSE-5015 CP00Group Assignment
-
-3
-
-
