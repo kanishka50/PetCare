@@ -28,10 +28,16 @@
       "Bash(grep -l \"pet_vaccinations\" \"c:/Users/Kanishka/Desktop/pet-shop/database/migrations/\"*.php)",
       "Bash(php check_variants.php)",
       "Bash(del check_variants.php)",
-      "Bash(php check_prescriptions.php)"
+      "Bash(php check_prescriptions.php)",
+      "Bash(DB_DATABASE=pet_shop_test_db php artisan migrate --force)",
+      "Bash(mysql -u root -e \"CREATE DATABASE IF NOT EXISTS pet_shop_db_test;\")",
+      "Bash(\"/c/Program Files/MySQL/MySQL Server 8.0/bin/mysql.exe\" -u root -e \"CREATE DATABASE IF NOT EXISTS pet_shop_db_test;\")",
+      "Bash(\"/c/xampp/mysql/bin/mysql.exe\" -u root -e \"CREATE DATABASE IF NOT EXISTS pet_shop_db_test;\")",
+      "Bash(\"/c/laragon/bin/mysql/mysql-8.0.30-winx64/bin/mysql.exe\" -u root -e \"CREATE DATABASE IF NOT EXISTS pet_shop_db_test;\")"
     ],
     "additionalDirectories": [
-      "c:\\Users\\Kanishka\\Desktop\\pet-shop"
+      "c:\\Users\\Kanishka\\Desktop\\pet-shop",
+      "C:\\Users\\Kanishka\\Desktop\\pet-shop\\database\\migrations"
     ]
   }
 }

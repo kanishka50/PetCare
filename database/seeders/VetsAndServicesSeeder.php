@@ -8,29 +8,12 @@ use App\Models\VeterinarianProfile;
 use App\Models\VetSchedule;
 use App\Models\VetService;
 use Illuminate\Database\Seeder;
-use Illuminate\Support\Facades\DB;
 use Illuminate\Support\Facades\Hash;
 
 class VetsAndServicesSeeder extends Seeder
 {
     public function run(): void
     {
-        // Clear existing data (be careful with foreign key constraints)
-        DB::statement('SET FOREIGN_KEY_CHECKS=0;');
-
-        // Delete vet-related data first
-        VetSchedule::truncate();
-        VetService::truncate();
-        VeterinarianProfile::truncate();
-
-        // Delete vet users
-        User::where('role', 'vet')->delete();
-
-        // Delete existing services
-        ServiceType::truncate();
-
-        DB::statement('SET FOREIGN_KEY_CHECKS=1;');
-
         // Create Services with Categories
         $services = [
             // Consultation Services

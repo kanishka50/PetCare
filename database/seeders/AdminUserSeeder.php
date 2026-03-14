@@ -9,23 +9,50 @@ use Illuminate\Support\Facades\Hash;
 class AdminUserSeeder extends Seeder
 {
     /**
-     * Run the database seeds.
+     * Seed admin, pharmacy, and cashier staff users.
      */
     public function run(): void
     {
-        DB::table('users')->updateOrInsert(
-            ['email' => 'admin@petcareshop.lk'],
+        $staffUsers = [
             [
                 'name' => 'System Admin',
                 'email' => 'admin@petcareshop.lk',
                 'password' => Hash::make('password'),
                 'phone' => '+94 11 234 5678',
                 'role' => 'admin',
-                'email_verified_at' => now(),
                 'is_active' => true,
-                'created_at' => now(),
-                'updated_at' => now(),
-            ]
-        );
+                'email_verified_at' => now(),
+            ],
+            [
+                'name' => 'Pharmacy Staff',
+                'email' => 'pharmacy@petcareshop.lk',
+                'password' => Hash::make('password'),
+                'phone' => '+94 11 234 5679',
+                'role' => 'pharmacy',
+                'is_active' => true,
+                'email_verified_at' => now(),
+            ],
+            [
+                'name' => 'Cashier Staff',
+                'email' => 'cashier@petcareshop.lk',
+                'password' => Hash::make('password'),
+                'phone' => '+94 11 234 5680',
+                'role' => 'cashier',
+                'is_active' => true,
+                'email_verified_at' => now(),
+            ],
+        ];
+
+        foreach ($staffUsers as $user) {
+            DB::table('users')->updateOrInsert(
+                ['email' => $user['email']],
+                array_merge($user, [
+                    'created_at' => now(),
+                    'updated_at' => now(),
+                ])
+            );
+        }
+
+        $this->command->info('Admin, Pharmacy & Cashier users created.');
     }
 }

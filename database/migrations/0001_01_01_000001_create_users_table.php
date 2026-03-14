@@ -18,14 +18,13 @@ return new class extends Migration
             $table->string('password');
             $table->string('phone', 20)->nullable();
             $table->text('address')->nullable();
-            $table->enum('role', ['customer', 'admin', 'staff', 'vet'])->default('customer');
+            $table->enum('role', ['customer', 'admin', 'vet', 'pharmacy', 'cashier'])->default('customer');
             $table->timestamp('email_verified_at')->nullable();
             $table->boolean('is_active')->default(true);
             $table->rememberToken();
             $table->timestamps();
 
             $table->index('email');
-            $table->index('role');
             $table->index('is_active');
         });
 
@@ -33,8 +32,6 @@ return new class extends Migration
             $table->string('email')->primary();
             $table->string('token');
             $table->timestamp('created_at')->nullable();
-
-            $table->index('token');
         });
 
         Schema::create('sessions', function (Blueprint $table) {

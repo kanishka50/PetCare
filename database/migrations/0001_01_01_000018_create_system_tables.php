@@ -11,7 +11,6 @@ return new class extends Migration
      */
     public function up(): void
     {
-        // System Settings
         Schema::create('system_settings', function (Blueprint $table) {
             $table->id();
             $table->string('setting_key', 100)->unique();
@@ -21,7 +20,6 @@ return new class extends Migration
             $table->index('setting_key');
         });
 
-        // Email Logs
         Schema::create('email_logs', function (Blueprint $table) {
             $table->id();
             $table->foreignId('user_id')->nullable()->constrained()->onDelete('set null');
@@ -38,41 +36,18 @@ return new class extends Migration
             $table->index('status');
         });
 
-        // Payment Transactions
-        Schema::create('payment_transactions', function (Blueprint $table) {
-            $table->id();
-            $table->enum('transaction_type', ['order', 'appointment']);
-            $table->unsignedBigInteger('reference_id')->comment('order_id or appointment_id');
-            $table->foreignId('customer_id')->constrained('users')->onDelete('restrict');
-            $table->decimal('amount', 10, 2);
-            $table->string('currency', 3)->default('LKR');
-            $table->enum('payment_gateway', ['payhere', 'stripe']);
-            $table->string('gateway_transaction_id')->nullable();
-            $table->enum('status', ['pending', 'success', 'failed', 'refunded'])->default('pending');
-            $table->json('gateway_response')->nullable();
-            $table->timestamps();
-
-            $table->index('customer_id');
-            $table->index(['transaction_type', 'reference_id']);
-            $table->index('status');
-            $table->index('gateway_transaction_id');
-        });
-
-        // Cache table
         Schema::create('cache', function (Blueprint $table) {
             $table->string('key')->primary();
             $table->mediumText('value');
             $table->integer('expiration');
         });
 
-        // Cache locks
         Schema::create('cache_locks', function (Blueprint $table) {
             $table->string('key')->primary();
             $table->string('owner');
             $table->integer('expiration');
         });
 
-        // Jobs table
         Schema::create('jobs', function (Blueprint $table) {
             $table->id();
             $table->string('queue')->index();
@@ -83,7 +58,6 @@ return new class extends Migration
             $table->unsignedInteger('created_at');
         });
 
-        // Failed jobs
         Schema::create('failed_jobs', function (Blueprint $table) {
             $table->id();
             $table->string('uuid')->unique();
@@ -94,7 +68,6 @@ return new class extends Migration
             $table->timestamp('failed_at')->useCurrent();
         });
 
-        // Job batches (optional, for batch processing)
         Schema::create('job_batches', function (Blueprint $table) {
             $table->string('id')->primary();
             $table->string('name');
@@ -119,7 +92,6 @@ return new class extends Migration
         Schema::dropIfExists('jobs');
         Schema::dropIfExists('cache_locks');
         Schema::dropIfExists('cache');
-        Schema::dropIfExists('payment_transactions');
         Schema::dropIfExists('email_logs');
         Schema::dropIfExists('system_settings');
     }

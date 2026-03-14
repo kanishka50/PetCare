@@ -14,19 +14,32 @@ return new class extends Migration
         Schema::create('products', function (Blueprint $table) {
             $table->id();
             $table->foreignId('category_id')->constrained()->onDelete('restrict');
+            $table->foreignId('brand_id')->nullable()->constrained()->onDelete('set null');
             $table->string('name');
             $table->text('description')->nullable();
-            $table->decimal('price', 10, 2);
-            $table->unsignedInteger('stock_quantity')->default(0);
-            $table->boolean('prescription_required')->default(false);
             $table->boolean('is_active')->default(true);
             $table->timestamps();
 
             $table->index('category_id');
             $table->index('is_active');
-            $table->index('prescription_required');
-            $table->index('stock_quantity');
             $table->fullText(['name', 'description']);
+        });
+
+        Schema::create('product_variants', function (Blueprint $table) {
+            $table->id();
+            $table->foreignId('product_id')->constrained()->onDelete('cascade');
+            $table->string('variant_name', 100);
+            $table->decimal('price', 10, 2);
+            $table->decimal('cost_price', 10, 2)->default(0);
+            $table->unsignedInteger('stock_quantity')->default(0);
+            $table->decimal('discount_percentage', 5, 2)->nullable();
+            $table->date('discount_start_date')->nullable();
+            $table->date('discount_end_date')->nullable();
+            $table->unsignedInteger('reorder_level')->default(10);
+            $table->boolean('is_active')->default(true);
+            $table->timestamps();
+
+            $table->unique(['product_id', 'variant_name']);
         });
 
         Schema::create('product_images', function (Blueprint $table) {
@@ -48,6 +61,7 @@ return new class extends Migration
     public function down(): void
     {
         Schema::dropIfExists('product_images');
+        Schema::dropIfExists('product_variants');
         Schema::dropIfExists('products');
     }
 };

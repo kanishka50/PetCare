@@ -12,26 +12,26 @@ class DatabaseSeeder extends Seeder
     public function run(): void
     {
         $this->call([
-            // System Setup
-            AdminUserSeeder::class,
+            // 1. System Configuration
             SystemSettingsSeeder::class,
 
-            // Users (Staff, Vets, Customers)
+            // 2. Staff Users (Admin, Pharmacy, Cashier)
+            AdminUserSeeder::class,
+
+            // 3. Customer Accounts
             UserSeeder::class,
 
-            // Vet Profiles and Configuration
-            VeterinarianProfileSeeder::class,
-            VetScheduleSeeder::class,
+            // 4. Vets, Services, Vet Profiles, Schedules & Assignments
+            VetsAndServicesSeeder::class,
 
-            // Product Catalog
-            CategorySeeder::class,
-            ProductSeeder::class,
+            // 5. Product Catalog (Categories, Brands, Products, Variants, Images)
+            SampleDataSeeder::class,
+            AdditionalProductImagesSeeder::class,
 
-            // Services
-            ServiceTypeSeeder::class,
-            VetServiceSeeder::class,
+            // 6. Medicine Catalog (Categories, Medicines, Variants)
+            MedicineSeeder::class,
 
-            // Customer Data
+            // 7. Customer Pets
             PetSeeder::class,
         ]);
     }

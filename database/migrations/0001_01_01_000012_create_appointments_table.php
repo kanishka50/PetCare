@@ -23,11 +23,18 @@ return new class extends Migration
             $table->time('estimated_start_time');
             $table->decimal('consultation_fee', 10, 2);
             $table->decimal('channeling_fee', 10, 2);
+            $table->decimal('services_total', 10, 2)->default(0);
+            $table->decimal('medicines_total', 10, 2)->default(0);
+            $table->decimal('grand_total', 10, 2)->default(0);
             $table->decimal('total_amount', 10, 2);
             $table->text('reason_for_visit')->nullable();
-            $table->enum('status', ['booked', 'confirmed', 'completed', 'cancelled', 'no_show'])
-                ->default('booked');
+            $table->text('notes')->nullable();
+            $table->enum('status', ['booked', 'consulted', 'completed', 'cancelled'])->default('booked');
+            $table->enum('prescription_status', ['none', 'issued', 'dispensed'])->default('none');
             $table->enum('payment_status', ['pending', 'paid', 'failed', 'refunded'])->default('pending');
+            $table->enum('payment_method', ['cash', 'card_pos', 'bank_transfer'])->nullable();
+            $table->timestamp('paid_at')->nullable();
+            $table->foreignId('paid_by')->nullable()->constrained('users')->onDelete('set null');
             $table->string('payment_reference')->nullable();
             $table->text('cancellation_reason')->nullable();
             $table->timestamp('cancelled_at')->nullable();
@@ -43,6 +50,18 @@ return new class extends Migration
             $table->index(['vet_id', 'appointment_date']);
             $table->index('appointment_number');
         });
+
+        Schema::create('appointment_services', function (Blueprint $table) {
+            $table->id();
+            $table->foreignId('appointment_id')->constrained()->onDelete('cascade');
+            $table->foreignId('service_type_id')->constrained();
+            $table->unsignedInteger('quantity')->default(1);
+            $table->decimal('unit_price', 10, 2);
+            $table->decimal('subtotal', 10, 2);
+            $table->text('notes')->nullable();
+            $table->foreignId('performed_by')->nullable()->constrained('users')->onDelete('set null');
+            $table->timestamp('created_at');
+        });
     }
 
     /**
@@ -50,6 +69,7 @@ return new class extends Migration
      */
     public function down(): void
     {
+        Schema::dropIfExists('appointment_services');
         Schema::dropIfExists('appointments');
     }
 };
