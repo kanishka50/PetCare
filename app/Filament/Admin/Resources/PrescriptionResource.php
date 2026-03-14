@@ -30,9 +30,10 @@ class PrescriptionResource extends Resource
                     ->schema([
                         Forms\Components\Select::make('status')
                             ->options([
-                                'active' => 'Active',
-                                'expired' => 'Expired',
-                                'used' => 'Used',
+                                'draft' => 'Draft',
+                                'issued' => 'Issued',
+                                'partially_dispensed' => 'Partially Dispensed',
+                                'dispensed' => 'Dispensed',
                             ])
                             ->required(),
 
@@ -73,9 +74,10 @@ class PrescriptionResource extends Resource
                 Tables\Columns\TextColumn::make('status')
                     ->badge()
                     ->color(fn (string $state): string => match ($state) {
-                        'active' => 'success',
-                        'expired' => 'danger',
-                        'used' => 'gray',
+                        'draft' => 'warning',
+                        'issued' => 'info',
+                        'partially_dispensed' => 'primary',
+                        'dispensed' => 'success',
                         default => 'gray',
                     }),
 
@@ -88,9 +90,10 @@ class PrescriptionResource extends Resource
             ->filters([
                 Tables\Filters\SelectFilter::make('status')
                     ->options([
-                        'active' => 'Active',
-                        'expired' => 'Expired',
-                        'used' => 'Used',
+                        'draft' => 'Draft',
+                        'issued' => 'Issued',
+                        'partially_dispensed' => 'Partially Dispensed',
+                        'dispensed' => 'Dispensed',
                     ]),
             ])
             ->actions([

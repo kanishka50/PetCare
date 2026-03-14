@@ -136,7 +136,7 @@ class PrescriptionResource extends Resource
                                             ->mapWithKeys(function ($variant) {
                                                 $label = $variant->variant_name;
                                                 $label .= ' (Stock: ' . $variant->stock_quantity . ')';
-                                                $label .= ' - Rs. ' . number_format($variant->price, 2);
+                                                $label .= ' - Rs. ' . number_format($variant->unit_price, 2);
                                                 return [$variant->id => $label];
                                             });
                                     })
@@ -148,7 +148,7 @@ class PrescriptionResource extends Resource
                                         if ($state) {
                                             $variant = MedicineVariant::find($state);
                                             if ($variant) {
-                                                $set('unit_price', $variant->price);
+                                                $set('unit_price', $variant->unit_price);
                                             }
                                         }
                                     }),
@@ -188,12 +188,19 @@ class PrescriptionResource extends Resource
                                             ->default(1)
                                             ->helperText('Actual quantity to dispense'),
 
-                                        Forms\Components\TextInput::make('unit_price')
+                                        Forms\Components\Placeholder::make('unit_price_display')
                                             ->label('Unit Price')
-                                            ->numeric()
-                                            ->prefix('Rs.')
-                                            ->disabled()
-                                            ->dehydrated(),
+                                            ->content(function (Forms\Get $get) {
+                                                $variantId = $get('variant_id');
+                                                if ($variantId) {
+                                                    $variant = MedicineVariant::find($variantId);
+                                                    return $variant ? 'Rs. ' . number_format($variant->unit_price, 2) : 'Rs. 0.00';
+                                                }
+                                                return 'Rs. 0.00';
+                                            }),
+
+                                        Forms\Components\Hidden::make('unit_price')
+                                            ->default(0),
                                     ]),
 
                                 Forms\Components\Textarea::make('special_instructions')

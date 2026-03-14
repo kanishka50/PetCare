@@ -1,0 +1,157 @@
+<mxfile host="app.diagrams.net" agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/145.0.0.0 Safari/537.36 Edg/145.0.0.0" version="29.6.0">
+  <diagram id="petcare-arch" name="PetCare System Architecture">
+    <mxGraphModel dx="1053" dy="594" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="0" pageScale="1" pageWidth="1400" pageHeight="1000" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="title" parent="1" style="text;html=1;fontSize=22;fontStyle=1;align=center;verticalAlign=middle;fillColor=none;strokeColor=none;fontColor=#333333;" value="PetCare - System Architecture Diagram" vertex="1">
+          <mxGeometry height="35" width="500" x="200" y="15" as="geometry" />
+        </mxCell>
+        <mxCell id="user_customer" parent="1" style="shape=umlActor;verticalLabelPosition=bottom;verticalAlign=top;html=1;outlineConnect=0;fontSize=11;fontStyle=1;" value="Customer" vertex="1">
+          <mxGeometry height="50" width="30" x="120" y="70" as="geometry" />
+        </mxCell>
+        <mxCell id="user_admin" parent="1" style="shape=umlActor;verticalLabelPosition=bottom;verticalAlign=top;html=1;outlineConnect=0;fontSize=11;fontStyle=1;" value="Admin" vertex="1">
+          <mxGeometry height="50" width="30" x="290" y="70" as="geometry" />
+        </mxCell>
+        <mxCell id="user_vet" parent="1" style="shape=umlActor;verticalLabelPosition=bottom;verticalAlign=top;html=1;outlineConnect=0;fontSize=11;fontStyle=1;" value="Vet" vertex="1">
+          <mxGeometry height="50" width="30" x="440" y="70" as="geometry" />
+        </mxCell>
+        <mxCell id="user_cashier" parent="1" style="shape=umlActor;verticalLabelPosition=bottom;verticalAlign=top;html=1;outlineConnect=0;fontSize=11;fontStyle=1;" value="Cashier" vertex="1">
+          <mxGeometry height="50" width="30" x="590" y="70" as="geometry" />
+        </mxCell>
+        <mxCell id="user_pharmacy" parent="1" style="shape=umlActor;verticalLabelPosition=bottom;verticalAlign=top;html=1;outlineConnect=0;fontSize=11;fontStyle=1;" value="Pharmacy" vertex="1">
+          <mxGeometry height="50" width="30" x="740" y="70" as="geometry" />
+        </mxCell>
+        <mxCell id="pres_layer" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#E3F2FD;strokeColor=#1565C0;strokeWidth=2;arcSize=6;" value="" vertex="1">
+          <mxGeometry height="90" width="820" x="40" y="160" as="geometry" />
+        </mxCell>
+        <mxCell id="pres_label" parent="1" style="text;html=1;fontSize=13;fontStyle=0;align=left;verticalAlign=middle;fillColor=none;strokeColor=none;fontColor=#1565C0;" value="&lt;b&gt;Presentation Layer&lt;/b&gt;" vertex="1">
+          <mxGeometry height="22" width="170" x="55" y="163" as="geometry" />
+        </mxCell>
+        <mxCell id="blade" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#1976D2;strokeWidth=1.5;fontSize=11;arcSize=10;" value="&lt;b&gt;Blade Templates&lt;/b&gt;&lt;br&gt;&lt;font style=&#39;font-size:10px;&#39;&gt;Customer Portal&lt;/font&gt;" vertex="1">
+          <mxGeometry height="50" width="130" x="55" y="190" as="geometry" />
+        </mxCell>
+        <mxCell id="filament" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#1976D2;strokeWidth=1.5;fontSize=11;arcSize=10;" value="&lt;b&gt;Filament PHP v3.3&lt;/b&gt;&lt;br&gt;&lt;font style=&#39;font-size:10px;&#39;&gt;Admin / Vet / Cashier / Pharmacy&lt;/font&gt;" vertex="1">
+          <mxGeometry height="50" width="220" x="200" y="190" as="geometry" />
+        </mxCell>
+        <mxCell id="tailwind" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#1976D2;strokeWidth=1.5;fontSize=11;arcSize=10;" value="&lt;b&gt;Tailwind CSS v4&lt;/b&gt;" vertex="1">
+          <mxGeometry height="50" width="120" x="435" y="190" as="geometry" />
+        </mxCell>
+        <mxCell id="alpine" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#1976D2;strokeWidth=1.5;fontSize=11;arcSize=10;" value="&lt;b&gt;Alpine.js&lt;/b&gt;" vertex="1">
+          <mxGeometry height="50" width="90" x="570" y="190" as="geometry" />
+        </mxCell>
+        <mxCell id="vite" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#1976D2;strokeWidth=1.5;fontSize=11;arcSize=10;" value="&lt;b&gt;Vite v7&lt;/b&gt;" vertex="1">
+          <mxGeometry height="50" width="80" x="675" y="190" as="geometry" />
+        </mxCell>
+        <mxCell id="axios" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#1976D2;strokeWidth=1.5;fontSize=11;arcSize=10;" value="&lt;b&gt;Axios&lt;/b&gt;" vertex="1">
+          <mxGeometry height="50" width="75" x="770" y="190" as="geometry" />
+        </mxCell>
+        <mxCell id="a_cust" edge="1" parent="1" source="user_customer" style="endArrow=classic;html=1;strokeWidth=1.5;strokeColor=#555;" target="blade">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="a_admin" edge="1" parent="1" source="user_admin" style="endArrow=classic;html=1;strokeWidth=1.5;strokeColor=#555;" target="filament">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="a_vet" edge="1" parent="1" source="user_vet" style="endArrow=classic;html=1;strokeWidth=1.5;strokeColor=#555;" target="filament">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="a_cash" edge="1" parent="1" source="user_cashier" style="endArrow=classic;html=1;strokeWidth=1.5;strokeColor=#555;" target="filament">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="a_pharma" edge="1" parent="1" source="user_pharmacy" style="endArrow=classic;html=1;strokeWidth=1.5;strokeColor=#555;" target="filament">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="a_pres_app" edge="1" parent="1" style="endArrow=classic;startArrow=classic;html=1;strokeWidth=2;strokeColor=#333;fontSize=10;" value="&lt;b&gt;HTTPS&lt;/b&gt;">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="450" y="255" as="sourcePoint" />
+            <mxPoint x="450" y="290" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="app_layer" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#F3E5F5;strokeColor=#7B1FA2;strokeWidth=2;arcSize=6;" value="" vertex="1">
+          <mxGeometry height="200" width="820" x="40" y="290" as="geometry" />
+        </mxCell>
+        <mxCell id="app_label" parent="1" style="text;html=1;fontSize=13;align=left;verticalAlign=middle;fillColor=none;strokeColor=none;fontColor=#7B1FA2;" value="&lt;b&gt;Application Layer&lt;/b&gt; — Laravel 12.x + PHP 8.2+" vertex="1">
+          <mxGeometry height="22" width="350" x="55" y="293" as="geometry" />
+        </mxCell>
+        <mxCell id="routing" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#7B1FA2;strokeWidth=1.5;fontSize=11;arcSize=10;" value="&lt;b&gt;Routing &amp;&lt;br&gt;Middleware&lt;/b&gt;&lt;br&gt;&lt;font style=&#39;font-size:9px;&#39;&gt;Auth, CSRF,&lt;br&gt;Role-based&lt;/font&gt;" vertex="1">
+          <mxGeometry height="75" width="100" x="55" y="325" as="geometry" />
+        </mxCell>
+        <mxCell id="controllers" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#7B1FA2;strokeWidth=1.5;fontSize=11;arcSize=10;" value="&lt;b&gt;Controllers&lt;/b&gt;&lt;br&gt;&lt;font style=&#39;font-size:9px;&#39;&gt;Shop, Customer,&lt;br&gt;Auth, Booking,&lt;br&gt;Webhook&lt;/font&gt;" vertex="1">
+          <mxGeometry height="75" width="110" x="175" y="325" as="geometry" />
+        </mxCell>
+        <mxCell id="services" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#7B1FA2;strokeWidth=1.5;fontSize=11;arcSize=10;" value="&lt;b&gt;Services&lt;/b&gt;&lt;br&gt;&lt;font style=&#39;font-size:9px;&#39;&gt;Payment,&lt;br&gt;Booking,&lt;br&gt;Chatbot&lt;/font&gt;" vertex="1">
+          <mxGeometry height="75" width="100" x="305" y="325" as="geometry" />
+        </mxCell>
+        <mxCell id="models" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#7B1FA2;strokeWidth=1.5;fontSize=11;arcSize=10;" value="&lt;b&gt;Eloquent ORM&lt;/b&gt;&lt;br&gt;&lt;font style=&#39;font-size:9px;&#39;&gt;31 Models&lt;/font&gt;" vertex="1">
+          <mxGeometry height="75" width="105" x="425" y="325" as="geometry" />
+        </mxCell>
+        <mxCell id="notifications" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#7B1FA2;strokeWidth=1.5;fontSize=11;arcSize=10;" value="&lt;b&gt;Notifications&lt;br&gt;&amp; Mail&lt;/b&gt;&lt;br&gt;&lt;font style=&#39;font-size:9px;&#39;&gt;Email, Queue&lt;/font&gt;" vertex="1">
+          <mxGeometry height="75" width="105" x="550" y="325" as="geometry" />
+        </mxCell>
+        <mxCell id="auth" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#7B1FA2;strokeWidth=1.5;fontSize=11;arcSize=10;" value="&lt;b&gt;Authentication&lt;/b&gt;&lt;br&gt;&lt;font style=&#39;font-size:9px;&#39;&gt;Laravel Breeze&lt;br&gt;Session-based&lt;br&gt;5 Roles&lt;/font&gt;" vertex="1">
+          <mxGeometry height="75" width="110" x="675" y="325" as="geometry" />
+        </mxCell>
+        <mxCell id="f1" edge="1" parent="1" source="routing" style="endArrow=classic;html=1;strokeWidth=1.5;strokeColor=#9C27B0;dashed=1;" target="controllers">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="f2" edge="1" parent="1" source="controllers" style="endArrow=classic;html=1;strokeWidth=1.5;strokeColor=#9C27B0;dashed=1;" target="services">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="f3" edge="1" parent="1" source="services" style="endArrow=classic;html=1;strokeWidth=1.5;strokeColor=#9C27B0;dashed=1;" target="models">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="filament_res" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#EDE7F6;strokeColor=#7B1FA2;strokeWidth=1;fontSize=10;arcSize=10;" value="&lt;b&gt;Filament Resources &amp; Pages&lt;/b&gt; — Admin Panel / Vet Panel / Cashier Panel / Pharmacy Panel" vertex="1">
+          <mxGeometry height="30" width="730" x="55" y="420" as="geometry" />
+        </mxCell>
+        <mxCell id="queue" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#EDE7F6;strokeColor=#7B1FA2;strokeWidth=1;fontSize=10;arcSize=10;" value="&lt;b&gt;Queue System&lt;/b&gt; — Database Driver (Emails, Background Jobs)" vertex="1">
+          <mxGeometry height="28" width="730" x="55" y="455" as="geometry" />
+        </mxCell>
+        <mxCell id="a_app_data" edge="1" parent="1" style="endArrow=classic;startArrow=classic;html=1;strokeWidth=2;strokeColor=#333;fontSize=10;" value="&lt;b&gt;Eloquent ORM&lt;/b&gt;">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="300" y="495" as="sourcePoint" />
+            <mxPoint x="300" y="530" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="data_layer" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#E8F5E9;strokeColor=#2E7D32;strokeWidth=2;arcSize=6;" value="" vertex="1">
+          <mxGeometry height="110" width="480" x="40" y="530" as="geometry" />
+        </mxCell>
+        <mxCell id="data_label" parent="1" style="text;html=1;fontSize=13;align=left;verticalAlign=middle;fillColor=none;strokeColor=none;fontColor=#2E7D32;" value="&lt;b&gt;Data Layer&lt;/b&gt;" vertex="1">
+          <mxGeometry height="22" width="120" x="55" y="533" as="geometry" />
+        </mxCell>
+        <mxCell id="mysql" parent="1" style="shape=cylinder3;whiteSpace=wrap;html=1;boundedLbl=1;backgroundOutline=1;size=8;fillColor=#C8E6C9;strokeColor=#2E7D32;strokeWidth=2;" value="" vertex="1">
+          <mxGeometry height="55" width="50" x="70" y="565" as="geometry" />
+        </mxCell>
+        <mxCell id="mysql_text" parent="1" style="text;html=1;fontSize=12;align=left;verticalAlign=middle;fillColor=none;strokeColor=none;" value="&lt;b&gt;MySQL&lt;/b&gt;&lt;br&gt;&lt;font style=&#39;font-size:10px;&#39;&gt;30 Tables&lt;/font&gt;" vertex="1">
+          <mxGeometry height="40" width="80" x="130" y="570" as="geometry" />
+        </mxCell>
+        <mxCell id="storage_icon" parent="1" style="shape=mxgraph.azure.storage;fillColor=#C8E6C9;strokeColor=#2E7D32;strokeWidth=1.5;" value="" vertex="1">
+          <mxGeometry height="45" width="45" x="260" y="568" as="geometry" />
+        </mxCell>
+        <mxCell id="storage_text" parent="1" style="text;html=1;fontSize=12;align=left;verticalAlign=middle;fillColor=none;strokeColor=none;" value="&lt;b&gt;File Storage&lt;/b&gt;&lt;br&gt;&lt;font style=&#39;font-size:10px;&#39;&gt;Local Disk&lt;br&gt;(Images, Photos)&lt;/font&gt;" vertex="1">
+          <mxGeometry height="50" width="130" x="315" y="565" as="geometry" />
+        </mxCell>
+        <mxCell id="ext_layer" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FFF3E0;strokeColor=#E65100;strokeWidth=2;arcSize=6;" value="" vertex="1">
+          <mxGeometry height="110" width="300" x="560" y="530" as="geometry" />
+        </mxCell>
+        <mxCell id="ext_label" parent="1" style="text;html=1;fontSize=13;align=left;verticalAlign=middle;fillColor=none;strokeColor=none;fontColor=#E65100;" value="&lt;b&gt;External Services&lt;/b&gt;" vertex="1">
+          <mxGeometry height="22" width="160" x="575" y="533" as="geometry" />
+        </mxCell>
+        <mxCell id="stripe" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#635BFF;strokeWidth=2;fontSize=11;arcSize=10;" value="&lt;b&gt;Stripe&lt;/b&gt;&lt;br&gt;&lt;font style=&#39;font-size:10px;&#39;&gt;Payments (LKR)&lt;/font&gt;" vertex="1">
+          <mxGeometry height="55" width="120" x="575" y="565" as="geometry" />
+        </mxCell>
+        <mxCell id="smtp" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#D32F2F;strokeWidth=2;fontSize=11;arcSize=10;" value="&lt;b&gt;SMTP&lt;/b&gt;&lt;br&gt;&lt;font style=&#39;font-size:10px;&#39;&gt;Email Service&lt;/font&gt;" vertex="1">
+          <mxGeometry height="55" width="120" x="720" y="565" as="geometry" />
+        </mxCell>
+        <mxCell id="a_app_stripe" edge="1" parent="1" source="services" style="endArrow=classic;startArrow=classic;html=1;strokeWidth=1.5;strokeColor=#635BFF;" target="stripe" value="&lt;font style=&#39;font-size:9px;&#39;&gt;API&lt;/font&gt;">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="a_app_smtp" edge="1" parent="1" source="notifications" style="endArrow=classic;html=1;strokeWidth=1.5;strokeColor=#D32F2F;" target="smtp" value="&lt;font style=&#39;font-size:9px;&#39;&gt;SMTP&lt;/font&gt;">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="hosting" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#F5F5F5;strokeColor=#9E9E9E;strokeWidth=1.5;fontSize=10;arcSize=10;fontColor=#555;" value="&lt;b&gt;Hosting:&lt;/b&gt; Hostinger (Shared) | &lt;b&gt;SSL:&lt;/b&gt; HTTPS | &lt;b&gt;Storage:&lt;/b&gt; 50GB | &lt;b&gt;PHP:&lt;/b&gt; 8.2+" vertex="1">
+          <mxGeometry height="28" width="820" x="40" y="665" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>

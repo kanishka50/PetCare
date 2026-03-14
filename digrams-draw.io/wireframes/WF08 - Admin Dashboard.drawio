@@ -1,0 +1,151 @@
+<mxfile host="app.diagrams.net" agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/145.0.0.0 Safari/537.36 Edg/145.0.0.0" version="29.6.1">
+  <diagram name="WF08 - Admin Dashboard" id="wf08-admin">
+    <mxGraphModel dx="1416" dy="757" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1400" pageHeight="1200" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="title" parent="1" style="text;html=1;align=center;verticalAlign=middle;resizable=0;points=[];autosize=1;strokeColor=none;fillColor=none;fontSize=16;fontStyle=1;" value="WF08 — Admin Dashboard (Filament)" vertex="1">
+          <mxGeometry height="30" width="360" x="400" y="20" as="geometry" />
+        </mxCell>
+        <mxCell id="browser" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#f5f5f5;strokeColor=#999999;verticalAlign=top;arcSize=2;" value="" vertex="1">
+          <mxGeometry height="660" width="1000" x="100" y="60" as="geometry" />
+        </mxCell>
+        <mxCell id="sidebar" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#1e293b;strokeColor=#1e293b;" value="" vertex="1">
+          <mxGeometry height="660" width="220" x="100" y="60" as="geometry" />
+        </mxCell>
+        <mxCell id="admin_logo" parent="1" style="text;html=1;align=left;verticalAlign=middle;resizable=0;points=[];strokeColor=none;fillColor=none;fontSize=14;fontStyle=1;fontColor=#ffffff;" value="PetCare Admin" vertex="1">
+          <mxGeometry height="25" width="140" x="130" y="80" as="geometry" />
+        </mxCell>
+        <mxCell id="m_dash" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#334155;strokeColor=none;fontSize=10;fontColor=#ffffff;align=left;spacingLeft=15;fontStyle=1;" value="Dashboard" vertex="1">
+          <mxGeometry height="30" width="200" x="110" y="125" as="geometry" />
+        </mxCell>
+        <mxCell id="m_prod" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=none;strokeColor=none;fontSize=10;fontColor=#94a3b8;align=left;spacingLeft=15;" value="Products" vertex="1">
+          <mxGeometry height="30" width="200" x="110" y="160" as="geometry" />
+        </mxCell>
+        <mxCell id="m_orders" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=none;strokeColor=none;fontSize=10;fontColor=#94a3b8;align=left;spacingLeft=15;" value="Orders" vertex="1">
+          <mxGeometry height="30" width="200" x="110" y="195" as="geometry" />
+        </mxCell>
+        <mxCell id="m_cats" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=none;strokeColor=none;fontSize=10;fontColor=#94a3b8;align=left;spacingLeft=15;" value="Categories" vertex="1">
+          <mxGeometry height="30" width="200" x="110" y="230" as="geometry" />
+        </mxCell>
+        <mxCell id="m_brands" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=none;strokeColor=none;fontSize=10;fontColor=#94a3b8;align=left;spacingLeft=15;" value="Brands" vertex="1">
+          <mxGeometry height="30" width="200" x="110" y="265" as="geometry" />
+        </mxCell>
+        <mxCell id="m_cust" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=none;strokeColor=none;fontSize=10;fontColor=#94a3b8;align=left;spacingLeft=15;" value="Customers" vertex="1">
+          <mxGeometry height="30" width="200" x="110" y="300" as="geometry" />
+        </mxCell>
+        <mxCell id="m_appt" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=none;strokeColor=none;fontSize=10;fontColor=#94a3b8;align=left;spacingLeft=15;" value="Appointments" vertex="1">
+          <mxGeometry height="30" width="200" x="110" y="335" as="geometry" />
+        </mxCell>
+        <mxCell id="m_vets" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=none;strokeColor=none;fontSize=10;fontColor=#94a3b8;align=left;spacingLeft=15;" value="Veterinarians" vertex="1">
+          <mxGeometry height="30" width="200" x="110" y="370" as="geometry" />
+        </mxCell>
+        <mxCell id="m_med" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=none;strokeColor=none;fontSize=10;fontColor=#94a3b8;align=left;spacingLeft=15;" value="Medicines" vertex="1">
+          <mxGeometry height="30" width="200" x="110" y="405" as="geometry" />
+        </mxCell>
+        <mxCell id="m_rx" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=none;strokeColor=none;fontSize=10;fontColor=#94a3b8;align=left;spacingLeft=15;" value="Prescriptions" vertex="1">
+          <mxGeometry height="30" width="200" x="110" y="440" as="geometry" />
+        </mxCell>
+        <mxCell id="m_stock" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=none;strokeColor=none;fontSize=10;fontColor=#94a3b8;align=left;spacingLeft=15;" value="Stock Management" vertex="1">
+          <mxGeometry height="30" width="200" x="110" y="475" as="geometry" />
+        </mxCell>
+        <mxCell id="m_reviews" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=none;strokeColor=none;fontSize=10;fontColor=#94a3b8;align=left;spacingLeft=15;" value="Reviews" vertex="1">
+          <mxGeometry height="30" width="200" x="110" y="510" as="geometry" />
+        </mxCell>
+        <mxCell id="top_bar" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#eee;" value="" vertex="1">
+          <mxGeometry height="50" width="780" x="320" y="60" as="geometry" />
+        </mxCell>
+        <mxCell id="dash_title" parent="1" style="text;html=1;align=left;verticalAlign=middle;resizable=0;points=[];strokeColor=none;fillColor=none;fontSize=14;fontStyle=1;" value="Dashboard" vertex="1">
+          <mxGeometry height="25" width="100" x="340" y="72" as="geometry" />
+        </mxCell>
+        <mxCell id="admin_user" parent="1" style="text;html=1;align=right;verticalAlign=middle;resizable=0;points=[];strokeColor=none;fillColor=none;fontSize=10;fontColor=#666;" value="Admin User" vertex="1">
+          <mxGeometry height="20" width="80" x="990" y="75" as="geometry" />
+        </mxCell>
+        <mxCell id="s1" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#fff;strokeColor=#eee;" value="" vertex="1">
+          <mxGeometry height="85" width="170" x="340" y="130" as="geometry" />
+        </mxCell>
+        <mxCell id="s1_label" parent="1" style="text;html=1;align=left;verticalAlign=middle;resizable=0;points=[];strokeColor=none;fillColor=none;fontSize=10;fontColor=#666;" value="Total Revenue" vertex="1">
+          <mxGeometry height="18" width="100" x="355" y="140" as="geometry" />
+        </mxCell>
+        <mxCell id="s1_val" parent="1" style="text;html=1;align=left;verticalAlign=middle;resizable=0;points=[];strokeColor=none;fillColor=none;fontSize=20;fontStyle=1;" value="Rs. 458K" vertex="1">
+          <mxGeometry height="25" width="130" x="355" y="165" as="geometry" />
+        </mxCell>
+        <mxCell id="s1_change" parent="1" style="text;html=1;align=left;verticalAlign=middle;resizable=0;points=[];strokeColor=none;fillColor=none;fontSize=9;fontColor=#82b366;" value="+12.5% from last month" vertex="1">
+          <mxGeometry height="15" width="130" x="355" y="193" as="geometry" />
+        </mxCell>
+        <mxCell id="s2" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#fff;strokeColor=#eee;" value="" vertex="1">
+          <mxGeometry height="85" width="170" x="530" y="130" as="geometry" />
+        </mxCell>
+        <mxCell id="s2_label" parent="1" style="text;html=1;align=left;verticalAlign=middle;resizable=0;points=[];strokeColor=none;fillColor=none;fontSize=10;fontColor=#666;" value="Total Orders" vertex="1">
+          <mxGeometry height="18" width="100" x="545" y="140" as="geometry" />
+        </mxCell>
+        <mxCell id="s2_val" parent="1" style="text;html=1;align=left;verticalAlign=middle;resizable=0;points=[];strokeColor=none;fillColor=none;fontSize=20;fontStyle=1;" value="234" vertex="1">
+          <mxGeometry height="25" width="80" x="545" y="165" as="geometry" />
+        </mxCell>
+        <mxCell id="s3" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#fff;strokeColor=#eee;" value="" vertex="1">
+          <mxGeometry height="85" width="170" x="720" y="130" as="geometry" />
+        </mxCell>
+        <mxCell id="s3_label" parent="1" style="text;html=1;align=left;verticalAlign=middle;resizable=0;points=[];strokeColor=none;fillColor=none;fontSize=10;fontColor=#666;" value="Appointments" vertex="1">
+          <mxGeometry height="18" width="100" x="735" y="140" as="geometry" />
+        </mxCell>
+        <mxCell id="s3_val" parent="1" style="text;html=1;align=left;verticalAlign=middle;resizable=0;points=[];strokeColor=none;fillColor=none;fontSize=20;fontStyle=1;" value="67" vertex="1">
+          <mxGeometry height="25" width="60" x="735" y="165" as="geometry" />
+        </mxCell>
+        <mxCell id="s4" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#fff;strokeColor=#eee;" value="" vertex="1">
+          <mxGeometry height="85" width="170" x="910" y="130" as="geometry" />
+        </mxCell>
+        <mxCell id="s4_label" parent="1" style="text;html=1;align=left;verticalAlign=middle;resizable=0;points=[];strokeColor=none;fillColor=none;fontSize=10;fontColor=#666;" value="Customers" vertex="1">
+          <mxGeometry height="18" width="100" x="925" y="140" as="geometry" />
+        </mxCell>
+        <mxCell id="s4_val" parent="1" style="text;html=1;align=left;verticalAlign=middle;resizable=0;points=[];strokeColor=none;fillColor=none;fontSize=20;fontStyle=1;" value="189" vertex="1">
+          <mxGeometry height="25" width="60" x="925" y="165" as="geometry" />
+        </mxCell>
+        <mxCell id="chart1_box" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#fff;strokeColor=#eee;" value="" vertex="1">
+          <mxGeometry height="220" width="370" x="340" y="240" as="geometry" />
+        </mxCell>
+        <mxCell id="chart1_title" parent="1" style="text;html=1;align=left;verticalAlign=middle;resizable=0;points=[];strokeColor=none;fillColor=none;fontSize=12;fontStyle=1;" value="Revenue Overview" vertex="1">
+          <mxGeometry height="20" width="150" x="355" y="250" as="geometry" />
+        </mxCell>
+        <mxCell id="chart1_placeholder" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#f5f5f5;strokeColor=#ddd;fontSize=10;fontColor=#999;dashed=1;" value="[Bar Chart — Monthly Revenue]" vertex="1">
+          <mxGeometry height="165" width="340" x="355" y="280" as="geometry" />
+        </mxCell>
+        <mxCell id="chart2_box" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#fff;strokeColor=#eee;" value="" vertex="1">
+          <mxGeometry height="220" width="350" x="730" y="240" as="geometry" />
+        </mxCell>
+        <mxCell id="chart2_title" parent="1" style="text;html=1;align=left;verticalAlign=middle;resizable=0;points=[];strokeColor=none;fillColor=none;fontSize=12;fontStyle=1;" value="Orders by Status" vertex="1">
+          <mxGeometry height="20" width="150" x="745" y="250" as="geometry" />
+        </mxCell>
+        <mxCell id="chart2_placeholder" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#f5f5f5;strokeColor=#ddd;fontSize=10;fontColor=#999;dashed=1;" value="[Pie Chart — Order Status]" vertex="1">
+          <mxGeometry height="165" width="320" x="745" y="280" as="geometry" />
+        </mxCell>
+        <mxCell id="recent_box" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#fff;strokeColor=#eee;" value="" vertex="1">
+          <mxGeometry height="200" width="740" x="340" y="485" as="geometry" />
+        </mxCell>
+        <mxCell id="recent_title" parent="1" style="text;html=1;align=left;verticalAlign=middle;resizable=0;points=[];strokeColor=none;fillColor=none;fontSize=12;fontStyle=1;" value="Latest Orders" vertex="1">
+          <mxGeometry height="20" width="120" x="355" y="495" as="geometry" />
+        </mxCell>
+        <mxCell id="rt_header" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#f8f9fa;strokeColor=#eee;" value="" vertex="1">
+          <mxGeometry height="28" width="710" x="355" y="525" as="geometry" />
+        </mxCell>
+        <mxCell id="rt_h" parent="1" style="text;html=1;align=left;verticalAlign=middle;resizable=0;points=[];strokeColor=none;fillColor=none;fontSize=9;fontStyle=1;" value="Order #          Customer              Items       Total             Status                 Date" vertex="1">
+          <mxGeometry height="22" width="680" x="365" y="528" as="geometry" />
+        </mxCell>
+        <mxCell id="rt_r1" parent="1" style="text;html=1;align=left;verticalAlign=middle;resizable=0;points=[];strokeColor=none;fillColor=none;fontSize=9;" value="#ORD-0045    Kamal Perera        3          Rs. 13,350       Pending                Mar 06" vertex="1">
+          <mxGeometry height="22" width="680" x="365" y="558" as="geometry" />
+        </mxCell>
+        <mxCell id="rt_r2" parent="1" style="text;html=1;align=left;verticalAlign=middle;resizable=0;points=[];strokeColor=none;fillColor=none;fontSize=9;" value="#ORD-0044    Nimal Silva           2          Rs. 7,300         Shipped                Mar 05" vertex="1">
+          <mxGeometry height="22" width="680" x="365" y="582" as="geometry" />
+        </mxCell>
+        <mxCell id="rt_r3" parent="1" style="text;html=1;align=left;verticalAlign=middle;resizable=0;points=[];strokeColor=none;fillColor=none;fontSize=9;" value="#ORD-0043    Sanduni Fernando  1          Rs. 4,500         Delivered              Mar 04" vertex="1">
+          <mxGeometry height="22" width="680" x="365" y="606" as="geometry" />
+        </mxCell>
+        <mxCell id="ann_title" parent="1" style="text;html=1;align=left;verticalAlign=top;resizable=0;points=[];strokeColor=none;fillColor=none;fontSize=10;fontStyle=3;fontColor=#0000ff;" value="Annotations:" vertex="1">
+          <mxGeometry height="20" width="100" x="100" y="730" as="geometry" />
+        </mxCell>
+        <mxCell id="ann1" parent="1" style="text;html=1;align=left;verticalAlign=top;resizable=0;points=[];strokeColor=none;fillColor=none;fontSize=9;fontColor=#0000ff;" value="1. Filament PHP admin panel with dark sidebar navigation&lt;br&gt;2. Sidebar: Dashboard, Products, Orders, Categories, Brands, Customers, Appointments, Vets, Medicines, Prescriptions, Stock, Reviews&lt;br&gt;3. Stats widgets: Revenue, Orders, Appointments, Customers with trend indicators&lt;br&gt;4. Charts: Revenue overview (bar chart), Orders by status (pie chart)&lt;br&gt;5. Latest orders table with quick status view&lt;br&gt;6. Admin has full CRUD access to all resources" vertex="1">
+          <mxGeometry height="90" width="600" x="100" y="750" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>

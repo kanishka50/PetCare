@@ -1,0 +1,400 @@
+<mxfile host="app.diagrams.net" agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/145.0.0.0 Safari/537.36 Edg/145.0.0.0" version="29.6.1">
+  <diagram name="WF11 - Cashier Billing" id="wf11">
+    <mxGraphModel dx="1666" dy="891" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1400" pageHeight="1200" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="sidebar" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#1e1b4b;strokeColor=#312e81;" value="" vertex="1">
+          <mxGeometry height="1140" width="220" x="20" y="20" as="geometry" />
+        </mxCell>
+        <mxCell id="logo" parent="1" style="text;html=1;fontSize=20;fontStyle=1;fontColor=#FFFFFF;align=center;" value="PetCare" vertex="1">
+          <mxGeometry height="40" width="160" x="50" y="40" as="geometry" />
+        </mxCell>
+        <mxCell id="role_label" parent="1" style="text;html=1;fontSize=11;fontColor=#9CA3AF;align=center;" value="Cashier Panel" vertex="1">
+          <mxGeometry height="20" width="160" x="50" y="75" as="geometry" />
+        </mxCell>
+        <mxCell id="menu_billing" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#4338ca;strokeColor=none;fontColor=#FFFFFF;fontSize=13;align=left;spacingLeft=15;" value="  Billing" vertex="1">
+          <mxGeometry height="36" width="190" x="35" y="120" as="geometry" />
+        </mxCell>
+        <mxCell id="menu_billing_badge" parent="1" style="ellipse;whiteSpace=wrap;html=1;fillColor=#f59e0b;strokeColor=none;fontColor=#FFFFFF;fontSize=10;fontStyle=1;" value="5" vertex="1">
+          <mxGeometry height="24" width="24" x="190" y="126" as="geometry" />
+        </mxCell>
+        <mxCell id="menu_history" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=none;strokeColor=none;fontColor=#9CA3AF;fontSize=13;align=left;spacingLeft=15;" value="  Payment History" vertex="1">
+          <mxGeometry height="36" width="190" x="35" y="165" as="geometry" />
+        </mxCell>
+        <mxCell id="menu_customers" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=none;strokeColor=none;fontColor=#9CA3AF;fontSize=13;align=left;spacingLeft=15;" value="  Customers" vertex="1">
+          <mxGeometry height="36" width="190" x="35" y="210" as="geometry" />
+        </mxCell>
+        <mxCell id="menu_pets" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=none;strokeColor=none;fontColor=#9CA3AF;fontSize=13;align=left;spacingLeft=15;" value="  Pets" vertex="1">
+          <mxGeometry height="36" width="190" x="35" y="255" as="geometry" />
+        </mxCell>
+        <mxCell id="menu_bookings" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=none;strokeColor=none;fontColor=#9CA3AF;fontSize=13;align=left;spacingLeft=15;" value="  Book Appointment" vertex="1">
+          <mxGeometry height="36" width="190" x="35" y="300" as="geometry" />
+        </mxCell>
+        <mxCell id="content_bg" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#F3F4F6;strokeColor=#E5E7EB;" value="" vertex="1">
+          <mxGeometry height="1140" width="1120" x="260" y="20" as="geometry" />
+        </mxCell>
+        <mxCell id="topbar" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#E5E7EB;" value="" vertex="1">
+          <mxGeometry height="50" width="1120" x="260" y="20" as="geometry" />
+        </mxCell>
+        <mxCell id="page_title" parent="1" style="text;html=1;fontSize=16;fontStyle=1;fontColor=#111827;align=left;spacingLeft=10;" value="Appointments to Bill" vertex="1">
+          <mxGeometry height="30" width="250" x="280" y="30" as="geometry" />
+        </mxCell>
+        <mxCell id="user_avatar" parent="1" style="ellipse;whiteSpace=wrap;html=1;fillColor=#4338ca;strokeColor=none;fontColor=#FFFFFF;fontSize=12;fontStyle=1;" value="C" vertex="1">
+          <mxGeometry height="35" width="35" x="1330" y="28" as="geometry" />
+        </mxCell>
+        <mxCell id="stats_section" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=none;strokeColor=none;" value="" vertex="1">
+          <mxGeometry height="90" width="1080" x="280" y="85" as="geometry" />
+        </mxCell>
+        <mxCell id="stat1" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#E5E7EB;" value="" vertex="1">
+          <mxGeometry height="85" width="200" x="280" y="85" as="geometry" />
+        </mxCell>
+        <mxCell id="stat1_label" parent="1" style="text;html=1;fontSize=11;fontColor=#6B7280;align=left;spacingLeft=8;" value="Pending Payments" vertex="1">
+          <mxGeometry height="18" width="130" x="285" y="92" as="geometry" />
+        </mxCell>
+        <mxCell id="stat1_value" parent="1" style="text;html=1;fontSize=28;fontStyle=1;fontColor=#f59e0b;align=left;spacingLeft=8;" value="5" vertex="1">
+          <mxGeometry height="35" width="80" x="285" y="110" as="geometry" />
+        </mxCell>
+        <mxCell id="stat1_desc" parent="1" style="text;html=1;fontSize=10;fontColor=#9CA3AF;align=left;spacingLeft=8;" value="Rs. 12,500.00 to collect" vertex="1">
+          <mxGeometry height="18" width="160" x="285" y="145" as="geometry" />
+        </mxCell>
+        <mxCell id="stat2" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#E5E7EB;" value="" vertex="1">
+          <mxGeometry height="85" width="200" x="500" y="85" as="geometry" />
+        </mxCell>
+        <mxCell id="stat2_label" parent="1" style="text;html=1;fontSize=11;fontColor=#6B7280;align=left;spacingLeft=8;" value="Collected Today" vertex="1">
+          <mxGeometry height="18" width="130" x="505" y="92" as="geometry" />
+        </mxCell>
+        <mxCell id="stat2_value" parent="1" style="text;html=1;fontSize=22;fontStyle=1;fontColor=#10B981;align=left;spacingLeft=8;" value="Rs. 8,200.00" vertex="1">
+          <mxGeometry height="35" width="170" x="505" y="110" as="geometry" />
+        </mxCell>
+        <mxCell id="stat2_desc" parent="1" style="text;html=1;fontSize=10;fontColor=#9CA3AF;align=left;spacingLeft=8;" value="3 payments" vertex="1">
+          <mxGeometry height="18" width="100" x="505" y="145" as="geometry" />
+        </mxCell>
+        <mxCell id="stat3" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#E5E7EB;" value="" vertex="1">
+          <mxGeometry height="85" width="200" x="720" y="85" as="geometry" />
+        </mxCell>
+        <mxCell id="stat3_label" parent="1" style="text;html=1;fontSize=11;fontColor=#6B7280;align=left;spacingLeft=8;" value="Cash" vertex="1">
+          <mxGeometry height="18" width="130" x="725" y="92" as="geometry" />
+        </mxCell>
+        <mxCell id="stat3_value" parent="1" style="text;html=1;fontSize=22;fontStyle=1;fontColor=#10B981;align=left;spacingLeft=8;" value="Rs. 5,000.00" vertex="1">
+          <mxGeometry height="35" width="170" x="725" y="110" as="geometry" />
+        </mxCell>
+        <mxCell id="stat3_desc" parent="1" style="text;html=1;fontSize=10;fontColor=#9CA3AF;align=left;spacingLeft=8;" value="Cash payments today" vertex="1">
+          <mxGeometry height="18" width="130" x="725" y="145" as="geometry" />
+        </mxCell>
+        <mxCell id="stat4" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#E5E7EB;" value="" vertex="1">
+          <mxGeometry height="85" width="200" x="940" y="85" as="geometry" />
+        </mxCell>
+        <mxCell id="stat4_label" parent="1" style="text;html=1;fontSize=11;fontColor=#6B7280;align=left;spacingLeft=8;" value="Card (POS)" vertex="1">
+          <mxGeometry height="18" width="130" x="945" y="92" as="geometry" />
+        </mxCell>
+        <mxCell id="stat4_value" parent="1" style="text;html=1;fontSize=22;fontStyle=1;fontColor=#3B82F6;align=left;spacingLeft=8;" value="Rs. 3,200.00" vertex="1">
+          <mxGeometry height="35" width="170" x="945" y="110" as="geometry" />
+        </mxCell>
+        <mxCell id="stat4_desc" parent="1" style="text;html=1;fontSize=10;fontColor=#9CA3AF;align=left;spacingLeft=8;" value="Card payments today" vertex="1">
+          <mxGeometry height="18" width="130" x="945" y="145" as="geometry" />
+        </mxCell>
+        <mxCell id="filter_bar" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#E5E7EB;" value="" vertex="1">
+          <mxGeometry height="50" width="1080" x="280" y="190" as="geometry" />
+        </mxCell>
+        <mxCell id="filter_today" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#EEF2FF;strokeColor=#4338ca;fontColor=#4338ca;fontSize=11;" value="Today Only" vertex="1">
+          <mxGeometry height="30" width="100" x="295" y="200" as="geometry" />
+        </mxCell>
+        <mxCell id="search_box" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#F9FAFB;strokeColor=#D1D5DB;fontColor=#9CA3AF;fontSize=11;align=left;spacingLeft=10;" value="Search by appointment #, customer..." vertex="1">
+          <mxGeometry height="30" width="290" x="1050" y="200" as="geometry" />
+        </mxCell>
+        <mxCell id="table_container" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#E5E7EB;" value="" vertex="1">
+          <mxGeometry height="360" width="1080" x="280" y="255" as="geometry" />
+        </mxCell>
+        <mxCell id="th_bg" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#F9FAFB;strokeColor=#E5E7EB;" value="" vertex="1">
+          <mxGeometry height="35" width="1080" x="280" y="255" as="geometry" />
+        </mxCell>
+        <mxCell id="th1" parent="1" style="text;html=1;fontSize=11;fontStyle=1;fontColor=#374151;align=left;spacingLeft=8;" value="Appt #" vertex="1">
+          <mxGeometry height="25" width="90" x="285" y="260" as="geometry" />
+        </mxCell>
+        <mxCell id="th2" parent="1" style="text;html=1;fontSize=11;fontStyle=1;fontColor=#374151;align=left;" value="Customer" vertex="1">
+          <mxGeometry height="25" width="100" x="385" y="260" as="geometry" />
+        </mxCell>
+        <mxCell id="th3" parent="1" style="text;html=1;fontSize=11;fontStyle=1;fontColor=#374151;align=left;" value="Pet" vertex="1">
+          <mxGeometry height="25" width="70" x="495" y="260" as="geometry" />
+        </mxCell>
+        <mxCell id="th4" parent="1" style="text;html=1;fontSize=11;fontStyle=1;fontColor=#374151;align=left;" value="Vet" vertex="1">
+          <mxGeometry height="25" width="90" x="575" y="260" as="geometry" />
+        </mxCell>
+        <mxCell id="th5" parent="1" style="text;html=1;fontSize=11;fontStyle=1;fontColor=#374151;align=left;" value="Date" vertex="1">
+          <mxGeometry height="25" width="85" x="675" y="260" as="geometry" />
+        </mxCell>
+        <mxCell id="th6" parent="1" style="text;html=1;fontSize=11;fontStyle=1;fontColor=#374151;align=left;" value="Channeling" vertex="1">
+          <mxGeometry height="25" width="85" x="770" y="260" as="geometry" />
+        </mxCell>
+        <mxCell id="th7" parent="1" style="text;html=1;fontSize=11;fontStyle=1;fontColor=#374151;align=left;" value="Services" vertex="1">
+          <mxGeometry height="25" width="75" x="865" y="260" as="geometry" />
+        </mxCell>
+        <mxCell id="th8" parent="1" style="text;html=1;fontSize=11;fontStyle=1;fontColor=#374151;align=left;" value="Medicines" vertex="1">
+          <mxGeometry height="25" width="80" x="950" y="260" as="geometry" />
+        </mxCell>
+        <mxCell id="th9" parent="1" style="text;html=1;fontSize=11;fontStyle=1;fontColor=#374151;align=left;" value="Total" vertex="1">
+          <mxGeometry height="25" width="70" x="1040" y="260" as="geometry" />
+        </mxCell>
+        <mxCell id="th10" parent="1" style="text;html=1;fontSize=11;fontStyle=1;fontColor=#374151;align=left;" value="Actions" vertex="1">
+          <mxGeometry height="25" width="80" x="1120" y="260" as="geometry" />
+        </mxCell>
+        <mxCell id="row1_line" parent="1" style="line;html=1;strokeColor=#E5E7EB;" value="" vertex="1">
+          <mxGeometry height="1" width="1080" x="280" y="290" as="geometry" />
+        </mxCell>
+        <mxCell id="r1c1" parent="1" style="text;html=1;fontSize=11;fontColor=#4338ca;align=left;spacingLeft=8;" value="APT-0042" vertex="1">
+          <mxGeometry height="25" width="90" x="285" y="298" as="geometry" />
+        </mxCell>
+        <mxCell id="r1c2" parent="1" style="text;html=1;fontSize=11;fontColor=#374151;align=left;" value="Nimal Perera" vertex="1">
+          <mxGeometry height="25" width="100" x="385" y="298" as="geometry" />
+        </mxCell>
+        <mxCell id="r1c3" parent="1" style="text;html=1;fontSize=11;fontColor=#374151;align=left;" value="Buddy" vertex="1">
+          <mxGeometry height="25" width="70" x="495" y="298" as="geometry" />
+        </mxCell>
+        <mxCell id="r1c4" parent="1" style="text;html=1;fontSize=11;fontColor=#374151;align=left;" value="Dr. Silva" vertex="1">
+          <mxGeometry height="25" width="90" x="575" y="298" as="geometry" />
+        </mxCell>
+        <mxCell id="r1c5" parent="1" style="text;html=1;fontSize=11;fontColor=#374151;align=left;" value="Mar 06, 2026" vertex="1">
+          <mxGeometry height="25" width="85" x="675" y="298" as="geometry" />
+        </mxCell>
+        <mxCell id="r1c6" parent="1" style="text;html=1;fontSize=11;fontColor=#374151;align=left;" value="Rs. 500" vertex="1">
+          <mxGeometry height="25" width="85" x="770" y="298" as="geometry" />
+        </mxCell>
+        <mxCell id="r1c7" parent="1" style="text;html=1;fontSize=11;fontColor=#374151;align=left;" value="Rs. 1,200" vertex="1">
+          <mxGeometry height="25" width="75" x="865" y="298" as="geometry" />
+        </mxCell>
+        <mxCell id="r1c8" parent="1" style="text;html=1;fontSize=11;fontColor=#374151;align=left;" value="Rs. 800" vertex="1">
+          <mxGeometry height="25" width="80" x="950" y="298" as="geometry" />
+        </mxCell>
+        <mxCell id="r1c9" parent="1" style="text;html=1;fontSize=11;fontStyle=1;fontColor=#10B981;align=left;" value="Rs. 2,500" vertex="1">
+          <mxGeometry height="25" width="70" x="1040" y="298" as="geometry" />
+        </mxCell>
+        <mxCell id="r1_view" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#EEF2FF;strokeColor=#4338ca;fontColor=#4338ca;fontSize=10;" value="View" vertex="1">
+          <mxGeometry height="22" width="40" x="1120" y="300" as="geometry" />
+        </mxCell>
+        <mxCell id="r1_pay" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#10B981;strokeColor=none;fontColor=#FFFFFF;fontSize=10;" value="Collect" vertex="1">
+          <mxGeometry height="22" width="50" x="1165" y="300" as="geometry" />
+        </mxCell>
+        <mxCell id="row2_line" parent="1" style="line;html=1;strokeColor=#E5E7EB;" value="" vertex="1">
+          <mxGeometry height="1" width="1080" x="280" y="330" as="geometry" />
+        </mxCell>
+        <mxCell id="r2c1" parent="1" style="text;html=1;fontSize=11;fontColor=#4338ca;align=left;spacingLeft=8;" value="APT-0041" vertex="1">
+          <mxGeometry height="25" width="90" x="285" y="338" as="geometry" />
+        </mxCell>
+        <mxCell id="r2c2" parent="1" style="text;html=1;fontSize=11;fontColor=#374151;align=left;" value="Kamala De Silva" vertex="1">
+          <mxGeometry height="25" width="100" x="385" y="338" as="geometry" />
+        </mxCell>
+        <mxCell id="r2c3" parent="1" style="text;html=1;fontSize=11;fontColor=#374151;align=left;" value="Mimi" vertex="1">
+          <mxGeometry height="25" width="70" x="495" y="338" as="geometry" />
+        </mxCell>
+        <mxCell id="r2c4" parent="1" style="text;html=1;fontSize=11;fontColor=#374151;align=left;" value="Dr. Fernando" vertex="1">
+          <mxGeometry height="25" width="90" x="575" y="338" as="geometry" />
+        </mxCell>
+        <mxCell id="r2c5" parent="1" style="text;html=1;fontSize=11;fontColor=#374151;align=left;" value="Mar 06, 2026" vertex="1">
+          <mxGeometry height="25" width="85" x="675" y="338" as="geometry" />
+        </mxCell>
+        <mxCell id="r2c6" parent="1" style="text;html=1;fontSize=11;fontColor=#374151;align=left;" value="Rs. 500" vertex="1">
+          <mxGeometry height="25" width="85" x="770" y="338" as="geometry" />
+        </mxCell>
+        <mxCell id="r2c7" parent="1" style="text;html=1;fontSize=11;fontColor=#374151;align=left;" value="Rs. 2,000" vertex="1">
+          <mxGeometry height="25" width="75" x="865" y="338" as="geometry" />
+        </mxCell>
+        <mxCell id="r2c8" parent="1" style="text;html=1;fontSize=11;fontColor=#374151;align=left;" value="Rs. 1,500" vertex="1">
+          <mxGeometry height="25" width="80" x="950" y="338" as="geometry" />
+        </mxCell>
+        <mxCell id="r2c9" parent="1" style="text;html=1;fontSize=11;fontStyle=1;fontColor=#10B981;align=left;" value="Rs. 4,000" vertex="1">
+          <mxGeometry height="25" width="70" x="1040" y="338" as="geometry" />
+        </mxCell>
+        <mxCell id="r2_view" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#EEF2FF;strokeColor=#4338ca;fontColor=#4338ca;fontSize=10;" value="View" vertex="1">
+          <mxGeometry height="22" width="40" x="1120" y="340" as="geometry" />
+        </mxCell>
+        <mxCell id="r2_pay" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#10B981;strokeColor=none;fontColor=#FFFFFF;fontSize=10;" value="Collect" vertex="1">
+          <mxGeometry height="22" width="50" x="1165" y="340" as="geometry" />
+        </mxCell>
+        <mxCell id="row3_line" parent="1" style="line;html=1;strokeColor=#E5E7EB;" value="" vertex="1">
+          <mxGeometry height="1" width="1080" x="280" y="370" as="geometry" />
+        </mxCell>
+        <mxCell id="r3c1" parent="1" style="text;html=1;fontSize=11;fontColor=#4338ca;align=left;spacingLeft=8;" value="APT-0040" vertex="1">
+          <mxGeometry height="25" width="90" x="285" y="378" as="geometry" />
+        </mxCell>
+        <mxCell id="r3c2" parent="1" style="text;html=1;fontSize=11;fontColor=#374151;align=left;" value="Suresh Kumar" vertex="1">
+          <mxGeometry height="25" width="100" x="385" y="378" as="geometry" />
+        </mxCell>
+        <mxCell id="r3c3" parent="1" style="text;html=1;fontSize=11;fontColor=#374151;align=left;" value="Rex" vertex="1">
+          <mxGeometry height="25" width="70" x="495" y="378" as="geometry" />
+        </mxCell>
+        <mxCell id="r3c4" parent="1" style="text;html=1;fontSize=11;fontColor=#374151;align=left;" value="Dr. Silva" vertex="1">
+          <mxGeometry height="25" width="90" x="575" y="378" as="geometry" />
+        </mxCell>
+        <mxCell id="r3c5" parent="1" style="text;html=1;fontSize=11;fontColor=#374151;align=left;" value="Mar 06, 2026" vertex="1">
+          <mxGeometry height="25" width="85" x="675" y="378" as="geometry" />
+        </mxCell>
+        <mxCell id="r3c6" parent="1" style="text;html=1;fontSize=11;fontColor=#374151;align=left;" value="Rs. 500" vertex="1">
+          <mxGeometry height="25" width="85" x="770" y="378" as="geometry" />
+        </mxCell>
+        <mxCell id="r3c7" parent="1" style="text;html=1;fontSize=11;fontColor=#374151;align=left;" value="Rs. 3,500" vertex="1">
+          <mxGeometry height="25" width="75" x="865" y="378" as="geometry" />
+        </mxCell>
+        <mxCell id="r3c8" parent="1" style="text;html=1;fontSize=11;fontColor=#374151;align=left;" value="Rs. 2,000" vertex="1">
+          <mxGeometry height="25" width="80" x="950" y="378" as="geometry" />
+        </mxCell>
+        <mxCell id="r3c9" parent="1" style="text;html=1;fontSize=11;fontStyle=1;fontColor=#10B981;align=left;" value="Rs. 6,000" vertex="1">
+          <mxGeometry height="25" width="70" x="1040" y="378" as="geometry" />
+        </mxCell>
+        <mxCell id="r3_view" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#EEF2FF;strokeColor=#4338ca;fontColor=#4338ca;fontSize=10;" value="View" vertex="1">
+          <mxGeometry height="22" width="40" x="1120" y="380" as="geometry" />
+        </mxCell>
+        <mxCell id="r3_pay" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#10B981;strokeColor=none;fontColor=#FFFFFF;fontSize=10;" value="Collect" vertex="1">
+          <mxGeometry height="22" width="50" x="1165" y="380" as="geometry" />
+        </mxCell>
+        <mxCell id="r1_status" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FEF3C7;strokeColor=none;fontColor=#D97706;fontSize=9;" value="Consulted" vertex="1">
+          <mxGeometry height="22" width="65" x="1230" y="300" as="geometry" />
+        </mxCell>
+        <mxCell id="r2_status" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FEF3C7;strokeColor=none;fontColor=#D97706;fontSize=9;" value="Consulted" vertex="1">
+          <mxGeometry height="22" width="65" x="1230" y="340" as="geometry" />
+        </mxCell>
+        <mxCell id="r3_status" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FEF3C7;strokeColor=none;fontColor=#D97706;fontSize=9;" value="Consulted" vertex="1">
+          <mxGeometry height="22" width="65" x="1230" y="380" as="geometry" />
+        </mxCell>
+        <mxCell id="detail_title" parent="1" style="text;html=1;fontSize=14;fontStyle=1;fontColor=#111827;align=left;" value="Bill Detail View (When &quot;View Bill&quot; is clicked)" vertex="1">
+          <mxGeometry height="30" width="400" x="280" y="640" as="geometry" />
+        </mxCell>
+        <mxCell id="detail_section1" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#E5E7EB;" value="" vertex="1">
+          <mxGeometry height="100" width="1080" x="280" y="680" as="geometry" />
+        </mxCell>
+        <mxCell id="detail_s1_title" parent="1" style="text;html=1;fontSize=13;fontStyle=1;fontColor=#111827;align=left;spacingLeft=10;" value="Appointment Details" vertex="1">
+          <mxGeometry height="22" width="200" x="285" y="685" as="geometry" />
+        </mxCell>
+        <mxCell id="d1_label1" parent="1" style="text;html=1;fontSize=10;fontColor=#6B7280;align=left;spacingLeft=10;" value="Appointment #" vertex="1">
+          <mxGeometry height="16" width="120" x="285" y="712" as="geometry" />
+        </mxCell>
+        <mxCell id="d1_val1" parent="1" style="text;html=1;fontSize=12;fontColor=#111827;align=left;spacingLeft=10;" value="APT-0042" vertex="1">
+          <mxGeometry height="20" width="120" x="285" y="728" as="geometry" />
+        </mxCell>
+        <mxCell id="d1_label2" parent="1" style="text;html=1;fontSize=10;fontColor=#6B7280;align=left;" value="Date" vertex="1">
+          <mxGeometry height="16" width="120" x="535" y="712" as="geometry" />
+        </mxCell>
+        <mxCell id="d1_val2" parent="1" style="text;html=1;fontSize=12;fontColor=#111827;align=left;" value="Mar 06, 2026" vertex="1">
+          <mxGeometry height="20" width="120" x="535" y="728" as="geometry" />
+        </mxCell>
+        <mxCell id="d1_label3" parent="1" style="text;html=1;fontSize=10;fontColor=#6B7280;align=left;" value="Customer" vertex="1">
+          <mxGeometry height="16" width="120" x="785" y="712" as="geometry" />
+        </mxCell>
+        <mxCell id="d1_val3" parent="1" style="text;html=1;fontSize=12;fontColor=#111827;align=left;" value="Nimal Perera" vertex="1">
+          <mxGeometry height="20" width="120" x="785" y="728" as="geometry" />
+        </mxCell>
+        <mxCell id="d1_label4" parent="1" style="text;html=1;fontSize=10;fontColor=#6B7280;align=left;" value="Pet" vertex="1">
+          <mxGeometry height="16" width="120" x="1035" y="712" as="geometry" />
+        </mxCell>
+        <mxCell id="d1_val4" parent="1" style="text;html=1;fontSize=12;fontColor=#111827;align=left;" value="Buddy (Dog)" vertex="1">
+          <mxGeometry height="20" width="120" x="1035" y="728" as="geometry" />
+        </mxCell>
+        <mxCell id="d1_label5" parent="1" style="text;html=1;fontSize=10;fontColor=#6B7280;align=left;spacingLeft=10;" value="Veterinarian" vertex="1">
+          <mxGeometry height="16" width="120" x="285" y="752" as="geometry" />
+        </mxCell>
+        <mxCell id="d1_val5" parent="1" style="text;html=1;fontSize=12;fontColor=#111827;align=left;spacingLeft=10;" value="Dr. Silva" vertex="1">
+          <mxGeometry height="20" width="120" x="285" y="768" as="geometry" />
+        </mxCell>
+        <mxCell id="detail_section2" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#E5E7EB;" value="" vertex="1">
+          <mxGeometry height="120" width="1080" x="280" y="795" as="geometry" />
+        </mxCell>
+        <mxCell id="detail_s2_title" parent="1" style="text;html=1;fontSize=13;fontStyle=1;fontColor=#111827;align=left;spacingLeft=10;" value="Services Performed" vertex="1">
+          <mxGeometry height="22" width="200" x="285" y="800" as="geometry" />
+        </mxCell>
+        <mxCell id="svc_th" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#F9FAFB;strokeColor=#E5E7EB;" value="" vertex="1">
+          <mxGeometry height="25" width="1040" x="300" y="828" as="geometry" />
+        </mxCell>
+        <mxCell id="svc_th1" parent="1" style="text;html=1;fontSize=10;fontStyle=1;fontColor=#374151;align=left;spacingLeft=5;" value="Service" vertex="1">
+          <mxGeometry height="20" width="350" x="305" y="830" as="geometry" />
+        </mxCell>
+        <mxCell id="svc_th2" parent="1" style="text;html=1;fontSize=10;fontStyle=1;fontColor=#374151;align=left;" value="Qty" vertex="1">
+          <mxGeometry height="20" width="60" x="665" y="830" as="geometry" />
+        </mxCell>
+        <mxCell id="svc_th3" parent="1" style="text;html=1;fontSize=10;fontStyle=1;fontColor=#374151;align=left;" value="Unit Price" vertex="1">
+          <mxGeometry height="20" width="100" x="835" y="830" as="geometry" />
+        </mxCell>
+        <mxCell id="svc_th4" parent="1" style="text;html=1;fontSize=10;fontStyle=1;fontColor=#374151;align=left;" value="Subtotal" vertex="1">
+          <mxGeometry height="20" width="100" x="1100" y="830" as="geometry" />
+        </mxCell>
+        <mxCell id="svc_r1c1" parent="1" style="text;html=1;fontSize=11;fontColor=#374151;align=left;spacingLeft=5;" value="General Consultation" vertex="1">
+          <mxGeometry height="20" width="350" x="305" y="858" as="geometry" />
+        </mxCell>
+        <mxCell id="svc_r1c2" parent="1" style="text;html=1;fontSize=11;fontColor=#374151;align=left;" value="1" vertex="1">
+          <mxGeometry height="20" width="60" x="665" y="858" as="geometry" />
+        </mxCell>
+        <mxCell id="svc_r1c3" parent="1" style="text;html=1;fontSize=11;fontColor=#374151;align=left;" value="Rs. 1,200.00" vertex="1">
+          <mxGeometry height="20" width="100" x="835" y="858" as="geometry" />
+        </mxCell>
+        <mxCell id="svc_r1c4" parent="1" style="text;html=1;fontSize=11;fontColor=#374151;align=left;" value="Rs. 1,200.00" vertex="1">
+          <mxGeometry height="20" width="100" x="1100" y="858" as="geometry" />
+        </mxCell>
+        <mxCell id="svc_subtotal_label" parent="1" style="text;html=1;fontSize=11;fontStyle=1;fontColor=#374151;align=right;" value="Services Subtotal:" vertex="1">
+          <mxGeometry height="20" width="150" x="940" y="885" as="geometry" />
+        </mxCell>
+        <mxCell id="svc_subtotal_val" parent="1" style="text;html=1;fontSize=11;fontStyle=1;fontColor=#374151;align=left;" value="Rs. 1,200.00" vertex="1">
+          <mxGeometry height="20" width="100" x="1100" y="885" as="geometry" />
+        </mxCell>
+        <mxCell id="bill_summary" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#E5E7EB;" value="" vertex="1">
+          <mxGeometry height="120" width="1080" x="280" y="930" as="geometry" />
+        </mxCell>
+        <mxCell id="bill_title" parent="1" style="text;html=1;fontSize=13;fontStyle=1;fontColor=#111827;align=left;spacingLeft=10;" value="Bill Summary" vertex="1">
+          <mxGeometry height="22" width="200" x="285" y="935" as="geometry" />
+        </mxCell>
+        <mxCell id="bill_chan_label" parent="1" style="text;html=1;fontSize=12;fontColor=#374151;align=right;" value="Channeling Fee:" vertex="1">
+          <mxGeometry height="22" width="200" x="830" y="940" as="geometry" />
+        </mxCell>
+        <mxCell id="bill_chan_val" parent="1" style="text;html=1;fontSize=12;fontColor=#374151;align=left;" value="Rs. 500.00" vertex="1">
+          <mxGeometry height="22" width="120" x="1050" y="940" as="geometry" />
+        </mxCell>
+        <mxCell id="bill_svc_label" parent="1" style="text;html=1;fontSize=12;fontColor=#374151;align=right;" value="Services Total:" vertex="1">
+          <mxGeometry height="22" width="200" x="830" y="965" as="geometry" />
+        </mxCell>
+        <mxCell id="bill_svc_val" parent="1" style="text;html=1;fontSize=12;fontColor=#374151;align=left;" value="Rs. 1,200.00" vertex="1">
+          <mxGeometry height="22" width="120" x="1050" y="965" as="geometry" />
+        </mxCell>
+        <mxCell id="bill_med_label" parent="1" style="text;html=1;fontSize=12;fontColor=#374151;align=right;" value="Medicines Total:" vertex="1">
+          <mxGeometry height="22" width="200" x="830" y="990" as="geometry" />
+        </mxCell>
+        <mxCell id="bill_med_val" parent="1" style="text;html=1;fontSize=12;fontColor=#374151;align=left;" value="Rs. 800.00" vertex="1">
+          <mxGeometry height="22" width="120" x="1050" y="990" as="geometry" />
+        </mxCell>
+        <mxCell id="bill_line" parent="1" style="line;html=1;strokeColor=#E5E7EB;" value="" vertex="1">
+          <mxGeometry height="1" width="340" x="830" y="1037" as="geometry" />
+        </mxCell>
+        <mxCell id="bill_total_label" parent="1" style="text;html=1;fontSize=16;fontStyle=1;fontColor=#111827;align=right;" value="GRAND TOTAL:" vertex="1">
+          <mxGeometry height="28" width="200" x="830" y="1012" as="geometry" />
+        </mxCell>
+        <mxCell id="bill_total_val" parent="1" style="text;html=1;fontSize=16;fontStyle=1;fontColor=#10B981;align=left;" value="Rs. 2,500.00" vertex="1">
+          <mxGeometry height="28" width="150" x="1050" y="1012" as="geometry" />
+        </mxCell>
+        <mxCell id="btn_collect" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#10B981;strokeColor=none;fontColor=#FFFFFF;fontSize=13;fontStyle=1;" value="Collect Payment" vertex="1">
+          <mxGeometry height="40" width="160" x="1130" y="1080" as="geometry" />
+        </mxCell>
+        <mxCell id="btn_print" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#6B7280;strokeColor=none;fontColor=#FFFFFF;fontSize=13;" value="Print Receipt" vertex="1">
+          <mxGeometry height="40" width="150" x="960" y="1080" as="geometry" />
+        </mxCell>
+        <mxCell id="anno_title" parent="1" style="text;html=1;fontSize=16;fontStyle=5;fontColor=#4338ca;align=left;" value="WF11 - Cashier Billing View" vertex="1">
+          <mxGeometry height="30" width="400" x="20" y="1170" as="geometry" />
+        </mxCell>
+        <mxCell id="anno1" parent="1" style="text;html=1;fontSize=11;fontColor=light-dark(#4338ca, #868c98);align=left;" value="1. Stats Widgets: Pending payments count, collected today, cash total, card total (real-time)" vertex="1">
+          <mxGeometry height="20" width="600" x="20" y="1200" as="geometry" />
+        </mxCell>
+        <mxCell id="anno2" parent="1" style="text;html=1;fontSize=11;fontColor=light-dark(#4338ca, #868c98);align=left;" value="2. Table: Shows only &quot;Consulted&quot; appointments (ready for billing), filtered to today by default" vertex="1">
+          <mxGeometry height="20" width="600" x="20" y="1220" as="geometry" />
+        </mxCell>
+        <mxCell id="anno3" parent="1" style="text;html=1;fontSize=11;fontColor=light-dark(#4338ca, #868c98);align=left;" value="3. Each row shows: Channeling fee + Services total + Medicines total = Grand Total" vertex="1">
+          <mxGeometry height="20" width="600" x="20" y="1240" as="geometry" />
+        </mxCell>
+        <mxCell id="anno4" parent="1" style="text;html=1;fontSize=11;fontColor=light-dark(#4338ca, #868c98);align=left;" value="4. &quot;Collect&quot; button opens payment method modal (Cash / Card POS / Bank Transfer)" vertex="1">
+          <mxGeometry height="20" width="600" x="20" y="1260" as="geometry" />
+        </mxCell>
+        <mxCell id="anno5" parent="1" style="text;html=1;fontSize=11;fontColor=light-dark(#4338ca, #868c98);align=left;" value="5. View Bill: Shows appointment details, services performed, prescribed medicines, and bill summary" vertex="1">
+          <mxGeometry height="20" width="600" x="20" y="1280" as="geometry" />
+        </mxCell>
+        <mxCell id="anno6" parent="1" style="text;html=1;fontSize=11;fontColor=light-dark(#4338ca, #868c98);align=left;" value="6. After payment: Print Receipt button becomes available" vertex="1">
+          <mxGeometry height="20" width="600" x="20" y="1300" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>

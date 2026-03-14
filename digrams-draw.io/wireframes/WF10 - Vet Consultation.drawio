@@ -1,0 +1,154 @@
+<mxfile host="app.diagrams.net" agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/145.0.0.0 Safari/537.36 Edg/145.0.0.0" version="29.6.1">
+  <diagram name="WF10 - Vet Consultation" id="wf10-vet">
+    <mxGraphModel dx="2575" dy="1376" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1400" pageHeight="1300" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="title" parent="1" style="text;html=1;align=center;verticalAlign=middle;resizable=0;points=[];autosize=1;strokeColor=none;fillColor=none;fontSize=16;fontStyle=1;" value="WF10 — Vet Consultation View (Filament)" vertex="1">
+          <mxGeometry height="30" width="380" x="380" y="20" as="geometry" />
+        </mxCell>
+        <mxCell id="browser" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#f5f5f5;strokeColor=#999999;verticalAlign=top;arcSize=2;" value="" vertex="1">
+          <mxGeometry height="1060" width="1000" x="100" y="60" as="geometry" />
+        </mxCell>
+        <mxCell id="sidebar" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#1e293b;strokeColor=#1e293b;" value="" vertex="1">
+          <mxGeometry height="1060" width="220" x="100" y="60" as="geometry" />
+        </mxCell>
+        <mxCell id="admin_logo" parent="1" style="text;html=1;align=left;verticalAlign=middle;resizable=0;points=[];strokeColor=none;fillColor=none;fontSize=14;fontStyle=1;fontColor=#ffffff;" value="PetCare Vet" vertex="1">
+          <mxGeometry height="25" width="140" x="130" y="80" as="geometry" />
+        </mxCell>
+        <mxCell id="m1" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=none;strokeColor=none;fontSize=10;fontColor=#94a3b8;align=left;spacingLeft=15;" value="Today&#39;s Appointments" vertex="1">
+          <mxGeometry height="28" width="200" x="110" y="125" as="geometry" />
+        </mxCell>
+        <mxCell id="m2" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#334155;strokeColor=none;fontSize=10;fontColor=#ffffff;align=left;spacingLeft=15;fontStyle=1;" value="Consultation" vertex="1">
+          <mxGeometry height="28" width="200" x="110" y="158" as="geometry" />
+        </mxCell>
+        <mxCell id="m3" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=none;strokeColor=none;fontSize=10;fontColor=#94a3b8;align=left;spacingLeft=15;" value="My Schedule" vertex="1">
+          <mxGeometry height="28" width="200" x="110" y="191" as="geometry" />
+        </mxCell>
+        <mxCell id="m4" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=none;strokeColor=none;fontSize=10;fontColor=#94a3b8;align=left;spacingLeft=15;" value="My Services" vertex="1">
+          <mxGeometry height="28" width="200" x="110" y="224" as="geometry" />
+        </mxCell>
+        <mxCell id="top_bar" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#eee;" value="" vertex="1">
+          <mxGeometry height="50" width="780" x="320" y="60" as="geometry" />
+        </mxCell>
+        <mxCell id="page_t" parent="1" style="text;html=1;align=left;verticalAlign=middle;resizable=0;points=[];strokeColor=none;fillColor=none;fontSize=14;fontStyle=1;" value="Consultation — Appointment #APT-0123" vertex="1">
+          <mxGeometry height="25" width="350" x="340" y="72" as="geometry" />
+        </mxCell>
+        <mxCell id="patient_box" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#fff;strokeColor=#eee;" value="" vertex="1">
+          <mxGeometry height="100" width="740" x="340" y="130" as="geometry" />
+        </mxCell>
+        <mxCell id="patient_title" parent="1" style="text;html=1;align=left;verticalAlign=middle;resizable=0;points=[];strokeColor=none;fillColor=none;fontSize=12;fontStyle=1;" value="Patient Information" vertex="1">
+          <mxGeometry height="20" width="150" x="360" y="138" as="geometry" />
+        </mxCell>
+        <mxCell id="pet_photo" parent="1" style="ellipse;whiteSpace=wrap;html=1;fillColor=#f5f5f5;strokeColor=#ddd;fontSize=8;fontColor=#999;" value="[Pet Photo]" vertex="1">
+          <mxGeometry height="50" width="50" x="360" y="165" as="geometry" />
+        </mxCell>
+        <mxCell id="pet_details" parent="1" style="text;html=1;align=left;verticalAlign=top;resizable=0;points=[];strokeColor=none;fillColor=none;fontSize=10;" value="&lt;b&gt;Pet:&lt;/b&gt; Buddy (Labrador, Male, 3 yrs)&lt;br&gt;&lt;b&gt;Owner:&lt;/b&gt; Kanishka Perera | +94 77 123 4567&lt;br&gt;&lt;b&gt;Service:&lt;/b&gt; Vaccination | &lt;b&gt;Queue:&lt;/b&gt; #7" vertex="1">
+          <mxGeometry height="50" width="350" x="425" y="165" as="geometry" />
+        </mxCell>
+        <mxCell id="status_badge" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#d5e8d4;strokeColor=#82b366;fontSize=10;fontStyle=1;" value="In Progress" vertex="1">
+          <mxGeometry height="25" width="90" x="960" y="165" as="geometry" />
+        </mxCell>
+        <mxCell id="svc_box" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#fff;strokeColor=#eee;" value="" vertex="1">
+          <mxGeometry height="200" width="740" x="340" y="250" as="geometry" />
+        </mxCell>
+        <mxCell id="svc_title" parent="1" style="text;html=1;align=left;verticalAlign=middle;resizable=0;points=[];strokeColor=none;fillColor=none;fontSize=12;fontStyle=1;" value="Services Performed" vertex="1">
+          <mxGeometry height="20" width="150" x="360" y="258" as="geometry" />
+        </mxCell>
+        <mxCell id="add_svc_btn" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#d5e8d4;strokeColor=#82b366;fontSize=9;fontStyle=1;" value="+ Add Service" vertex="1">
+          <mxGeometry height="24" width="100" x="960" y="258" as="geometry" />
+        </mxCell>
+        <mxCell id="svt_h" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#f8f9fa;strokeColor=#eee;" value="" vertex="1">
+          <mxGeometry height="25" width="710" x="355" y="295" as="geometry" />
+        </mxCell>
+        <mxCell id="svt_htext" parent="1" style="text;html=1;align=left;verticalAlign=middle;resizable=0;points=[];strokeColor=none;fillColor=none;fontSize=9;fontStyle=1;" value="  Service                          Qty       Unit Price      Subtotal        Notes           Action" vertex="1">
+          <mxGeometry height="20" width="700" x="360" y="297" as="geometry" />
+        </mxCell>
+        <mxCell id="svt_r1" parent="1" style="text;html=1;align=left;verticalAlign=middle;resizable=0;points=[];strokeColor=none;fillColor=none;fontSize=9;" value="  Vaccination (Rabies)       1         Rs. 2,000       Rs. 2,000       Annual dose      Remove" vertex="1">
+          <mxGeometry height="20" width="700" x="360" y="325" as="geometry" />
+        </mxCell>
+        <mxCell id="svt_r2" parent="1" style="text;html=1;align=left;verticalAlign=middle;resizable=0;points=[];strokeColor=none;fillColor=none;fontSize=9;" value="  General Checkup              1         Rs. 1,500       Rs. 1,500       Routine             Remove" vertex="1">
+          <mxGeometry height="20" width="700" x="360" y="350" as="geometry" />
+        </mxCell>
+        <mxCell id="svt_total" parent="1" style="text;html=1;align=right;verticalAlign=middle;resizable=0;points=[];strokeColor=none;fillColor=none;fontSize=11;fontStyle=1;" value="Services Total: Rs. 3,500.00" vertex="1">
+          <mxGeometry height="20" width="200" x="830" y="385" as="geometry" />
+        </mxCell>
+        <mxCell id="rx_box" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#fff;strokeColor=#eee;" value="" vertex="1">
+          <mxGeometry height="260" width="740" x="340" y="470" as="geometry" />
+        </mxCell>
+        <mxCell id="rx_title" parent="1" style="text;html=1;align=left;verticalAlign=middle;resizable=0;points=[];strokeColor=none;fillColor=none;fontSize=12;fontStyle=1;" value="Write Prescription" vertex="1">
+          <mxGeometry height="20" width="150" x="360" y="478" as="geometry" />
+        </mxCell>
+        <mxCell id="diag_label" parent="1" style="text;html=1;align=left;verticalAlign=middle;resizable=0;points=[];strokeColor=none;fillColor=none;fontSize=10;" value="Diagnosis:" vertex="1">
+          <mxGeometry height="18" width="70" x="360" y="510" as="geometry" />
+        </mxCell>
+        <mxCell id="diag_input" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#fff;strokeColor=#ccc;fontSize=10;align=left;spacingLeft=8;" value="Annual vaccination and general health check" vertex="1">
+          <mxGeometry height="30" width="700" x="360" y="530" as="geometry" />
+        </mxCell>
+        <mxCell id="med_label" parent="1" style="text;html=1;align=left;verticalAlign=middle;resizable=0;points=[];strokeColor=none;fillColor=none;fontSize=10;fontStyle=1;" value="Prescribed Medicines:" vertex="1">
+          <mxGeometry height="18" width="150" x="360" y="575" as="geometry" />
+        </mxCell>
+        <mxCell id="add_med_btn" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#ffe6cc;strokeColor=#d79b00;fontSize=9;fontStyle=1;" value="+ Add Medicine" vertex="1">
+          <mxGeometry height="22" width="105" x="955" y="573" as="geometry" />
+        </mxCell>
+        <mxCell id="med_th" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#f8f9fa;strokeColor=#eee;" value="" vertex="1">
+          <mxGeometry height="22" width="700" x="360" y="605" as="geometry" />
+        </mxCell>
+        <mxCell id="med_thtext" parent="1" style="text;html=1;align=left;verticalAlign=middle;resizable=0;points=[];strokeColor=none;fillColor=none;fontSize=8;fontStyle=1;" value="  Medicine              Variant           Dosage         Frequency        Duration       Qty      Action" vertex="1">
+          <mxGeometry height="18" width="690" x="365" y="607" as="geometry" />
+        </mxCell>
+        <mxCell id="med_r1" parent="1" style="text;html=1;align=left;verticalAlign=middle;resizable=0;points=[];strokeColor=none;fillColor=none;fontSize=8;" value="  Amoxicillin           250mg tab       1 tab             Twice daily       7 days          14      Remove" vertex="1">
+          <mxGeometry height="18" width="690" x="365" y="630" as="geometry" />
+        </mxCell>
+        <mxCell id="med_r2" parent="1" style="text;html=1;align=left;verticalAlign=middle;resizable=0;points=[];strokeColor=none;fillColor=none;fontSize=8;" value="  Vitamin Supplement  Liquid 100ml   5ml               Once daily         30 days        1        Remove" vertex="1">
+          <mxGeometry height="18" width="690" x="365" y="652" as="geometry" />
+        </mxCell>
+        <mxCell id="inst_label" parent="1" style="text;html=1;align=left;verticalAlign=middle;resizable=0;points=[];strokeColor=none;fillColor=none;fontSize=10;" value="Instructions:" vertex="1">
+          <mxGeometry height="18" width="80" x="360" y="685" as="geometry" />
+        </mxCell>
+        <mxCell id="inst_input" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#fff;strokeColor=#ccc;fontSize=9;align=left;spacingLeft=8;verticalAlign=top;spacingTop=5;" value="Give medicine with food. Return for follow-up after 2 weeks." vertex="1">
+          <mxGeometry height="30" width="700" x="360" y="705" as="geometry" />
+        </mxCell>
+        <mxCell id="vax_box" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#fff;strokeColor=#eee;" value="" vertex="1">
+          <mxGeometry height="120" width="740" x="340" y="750" as="geometry" />
+        </mxCell>
+        <mxCell id="vax_title" parent="1" style="text;html=1;align=left;verticalAlign=middle;resizable=0;points=[];strokeColor=none;fillColor=none;fontSize=12;fontStyle=1;" value="Record Vaccination" vertex="1">
+          <mxGeometry height="20" width="150" x="360" y="758" as="geometry" />
+        </mxCell>
+        <mxCell id="vax_name_l" parent="1" style="text;html=1;align=left;verticalAlign=middle;resizable=0;points=[];strokeColor=none;fillColor=none;fontSize=9;" value="Vaccine Name:" vertex="1">
+          <mxGeometry height="15" width="80" x="360" y="790" as="geometry" />
+        </mxCell>
+        <mxCell id="vax_name" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#fff;strokeColor=#ccc;fontSize=9;align=left;spacingLeft=8;" value="Rabies Vaccine" vertex="1">
+          <mxGeometry height="25" width="200" x="360" y="808" as="geometry" />
+        </mxCell>
+        <mxCell id="vax_date_l" parent="1" style="text;html=1;align=left;verticalAlign=middle;resizable=0;points=[];strokeColor=none;fillColor=none;fontSize=9;" value="Date Given:" vertex="1">
+          <mxGeometry height="15" width="70" x="580" y="790" as="geometry" />
+        </mxCell>
+        <mxCell id="vax_date" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#fff;strokeColor=#ccc;fontSize=9;align=left;spacingLeft=8;" value="2026-03-06" vertex="1">
+          <mxGeometry height="25" width="130" x="580" y="808" as="geometry" />
+        </mxCell>
+        <mxCell id="vax_next_l" parent="1" style="text;html=1;align=left;verticalAlign=middle;resizable=0;points=[];strokeColor=none;fillColor=none;fontSize=9;" value="Next Due:" vertex="1">
+          <mxGeometry height="15" width="60" x="730" y="790" as="geometry" />
+        </mxCell>
+        <mxCell id="vax_next" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#fff;strokeColor=#ccc;fontSize=9;align=left;spacingLeft=8;" value="2027-03-06" vertex="1">
+          <mxGeometry height="25" width="130" x="730" y="808" as="geometry" />
+        </mxCell>
+        <mxCell id="vax_add_btn" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#d5e8d4;strokeColor=#82b366;fontSize=9;fontStyle=1;" value="Record" vertex="1">
+          <mxGeometry height="25" width="70" x="880" y="808" as="geometry" />
+        </mxCell>
+        <mxCell id="complete_btn" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#d5e8d4;strokeColor=#82b366;fontSize=13;fontStyle=1;" value="Complete Consultation" vertex="1">
+          <mxGeometry height="45" width="250" x="600" y="900" as="geometry" />
+        </mxCell>
+        <mxCell id="save_rx_btn" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#ffe6cc;strokeColor=#d79b00;fontSize=11;fontStyle=1;" value="Save Prescription" vertex="1">
+          <mxGeometry height="45" width="200" x="370" y="900" as="geometry" />
+        </mxCell>
+        <mxCell id="ann_title" parent="1" style="text;html=1;align=left;verticalAlign=top;resizable=0;points=[];strokeColor=none;fillColor=none;fontSize=10;fontStyle=3;fontColor=#0000ff;" value="Annotations:" vertex="1">
+          <mxGeometry height="20" width="100" x="100" y="1120" as="geometry" />
+        </mxCell>
+        <mxCell id="ann1" parent="1" style="text;html=1;align=left;verticalAlign=top;resizable=0;points=[];strokeColor=none;fillColor=none;fontSize=9;fontColor=#0000ff;" value="1. Patient info card: Pet details, Owner, Service type, Queue number, Status badge&lt;br&gt;2. Services Performed: Vet adds services with quantity, price, notes (auto-calculates total)&lt;br&gt;3. Write Prescription: Diagnosis, Medicine items (medicine + variant + dosage + frequency + duration + qty)&lt;br&gt;4. Record Vaccination: Vaccine name, date given, next due date&lt;br&gt;5. Save Prescription generates QR code for pharmacy to scan&lt;br&gt;6. Complete Consultation marks appointment as &#39;completed&#39; and sends to cashier queue" vertex="1">
+          <mxGeometry height="95" width="600" x="100" y="1140" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>

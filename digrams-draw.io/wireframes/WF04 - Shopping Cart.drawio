@@ -1,0 +1,181 @@
+<mxfile host="app.diagrams.net" agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/145.0.0.0 Safari/537.36 Edg/145.0.0.0" version="29.6.1">
+  <diagram name="WF04 - Shopping Cart" id="wf04-cart">
+    <mxGraphModel dx="2575" dy="1376" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1400" pageHeight="1200" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="title" parent="1" style="text;html=1;align=center;verticalAlign=middle;resizable=0;points=[];autosize=1;strokeColor=none;fillColor=none;fontSize=16;fontStyle=1;" value="WF04 — Shopping Cart" vertex="1">
+          <mxGeometry height="30" width="220" x="470" y="20" as="geometry" />
+        </mxCell>
+        <mxCell id="browser" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#f5f5f5;strokeColor=#999999;verticalAlign=top;arcSize=2;" value="" vertex="1">
+          <mxGeometry height="560" width="900" x="150" y="60" as="geometry" />
+        </mxCell>
+        <mxCell id="header_bg" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;" value="" vertex="1">
+          <mxGeometry height="60" width="900" x="150" y="60" as="geometry" />
+        </mxCell>
+        <mxCell id="logo" parent="1" style="text;html=1;align=left;verticalAlign=middle;resizable=0;points=[];strokeColor=none;fillColor=none;fontSize=14;fontStyle=1;" value="PetCare" vertex="1">
+          <mxGeometry height="30" width="80" x="180" y="72" as="geometry" />
+        </mxCell>
+        <mxCell id="nav_links" parent="1" style="text;html=1;align=center;verticalAlign=middle;resizable=0;points=[];strokeColor=none;fillColor=none;fontSize=10;" value="Home    |    Shop    |    Appointments    |    About    |    Contact" vertex="1">
+          <mxGeometry height="25" width="350" x="430" y="75" as="geometry" />
+        </mxCell>
+        <mxCell id="breadcrumb" parent="1" style="text;html=1;align=left;verticalAlign=middle;resizable=0;points=[];strokeColor=none;fillColor=none;fontSize=10;fontColor=#666;" value="Home  &gt;  Shopping Cart" vertex="1">
+          <mxGeometry height="20" width="200" x="180" y="135" as="geometry" />
+        </mxCell>
+        <mxCell id="page_title" parent="1" style="text;html=1;align=left;verticalAlign=middle;resizable=0;points=[];strokeColor=none;fillColor=none;fontSize=18;fontStyle=1;" value="Shopping Cart (3 items)" vertex="1">
+          <mxGeometry height="30" width="300" x="180" y="160" as="geometry" />
+        </mxCell>
+        <mxCell id="th_bg" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#f0f0f0;strokeColor=#ddd;" value="" vertex="1">
+          <mxGeometry height="35" width="580" x="180" y="210" as="geometry" />
+        </mxCell>
+        <mxCell id="th_product" parent="1" style="text;html=1;align=left;verticalAlign=middle;resizable=0;points=[];strokeColor=none;fillColor=none;fontSize=10;fontStyle=1;" value="Product" vertex="1">
+          <mxGeometry height="25" width="200" x="195" y="215" as="geometry" />
+        </mxCell>
+        <mxCell id="th_price" parent="1" style="text;html=1;align=center;verticalAlign=middle;resizable=0;points=[];strokeColor=none;fillColor=none;fontSize=10;fontStyle=1;" value="Price" vertex="1">
+          <mxGeometry height="25" width="80" x="430" y="215" as="geometry" />
+        </mxCell>
+        <mxCell id="th_qty" parent="1" style="text;html=1;align=center;verticalAlign=middle;resizable=0;points=[];strokeColor=none;fillColor=none;fontSize=10;fontStyle=1;" value="Qty" vertex="1">
+          <mxGeometry height="25" width="60" x="530" y="215" as="geometry" />
+        </mxCell>
+        <mxCell id="th_subtotal" parent="1" style="text;html=1;align=center;verticalAlign=middle;resizable=0;points=[];strokeColor=none;fillColor=none;fontSize=10;fontStyle=1;" value="Subtotal" vertex="1">
+          <mxGeometry height="25" width="80" x="610" y="215" as="geometry" />
+        </mxCell>
+        <mxCell id="th_action" parent="1" style="text;html=1;align=center;verticalAlign=middle;resizable=0;points=[];strokeColor=none;fillColor=none;fontSize=10;fontStyle=1;" value="Action" vertex="1">
+          <mxGeometry height="25" width="50" x="710" y="215" as="geometry" />
+        </mxCell>
+        <mxCell id="ci1_bg" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#fff;strokeColor=#eee;" value="" vertex="1">
+          <mxGeometry height="80" width="580" x="180" y="250" as="geometry" />
+        </mxCell>
+        <mxCell id="ci1_img" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#f5f5f5;strokeColor=#ddd;fontSize=8;fontColor=#999;" value="[Img]" vertex="1">
+          <mxGeometry height="55" width="55" x="195" y="260" as="geometry" />
+        </mxCell>
+        <mxCell id="ci1_name" parent="1" style="text;html=1;align=left;verticalAlign=top;resizable=0;points=[];strokeColor=none;fillColor=none;fontSize=11;fontStyle=1;" value="Royal Canin Dog Food" vertex="1">
+          <mxGeometry height="18" width="160" x="260" y="265" as="geometry" />
+        </mxCell>
+        <mxCell id="ci1_var" parent="1" style="text;html=1;align=left;verticalAlign=top;resizable=0;points=[];strokeColor=none;fillColor=none;fontSize=9;fontColor=#888;" value="Variant: 3kg" vertex="1">
+          <mxGeometry height="15" width="100" x="260" y="285" as="geometry" />
+        </mxCell>
+        <mxCell id="ci1_price" parent="1" style="text;html=1;align=center;verticalAlign=middle;resizable=0;points=[];strokeColor=none;fillColor=none;fontSize=11;" value="Rs. 4,500" vertex="1">
+          <mxGeometry height="20" width="90" x="425" y="275" as="geometry" />
+        </mxCell>
+        <mxCell id="ci1_qty_m" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#fff;strokeColor=#ccc;fontSize=10;" value="-" vertex="1">
+          <mxGeometry height="22" width="22" x="525" y="275" as="geometry" />
+        </mxCell>
+        <mxCell id="ci1_qty_v" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#fff;strokeColor=#ccc;fontSize=10;" value="2" vertex="1">
+          <mxGeometry height="22" width="30" x="549" y="275" as="geometry" />
+        </mxCell>
+        <mxCell id="ci1_qty_p" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#fff;strokeColor=#ccc;fontSize=10;" value="+" vertex="1">
+          <mxGeometry height="22" width="22" x="581" y="275" as="geometry" />
+        </mxCell>
+        <mxCell id="ci1_sub" parent="1" style="text;html=1;align=center;verticalAlign=middle;resizable=0;points=[];strokeColor=none;fillColor=none;fontSize=11;fontStyle=1;" value="Rs. 9,000" vertex="1">
+          <mxGeometry height="20" width="90" x="610" y="275" as="geometry" />
+        </mxCell>
+        <mxCell id="ci1_del" parent="1" style="text;html=1;align=center;verticalAlign=middle;resizable=0;points=[];strokeColor=none;fillColor=none;fontSize=10;fontColor=#b85450;fontStyle=4;" value="Remove" vertex="1">
+          <mxGeometry height="20" width="50" x="705" y="275" as="geometry" />
+        </mxCell>
+        <mxCell id="ci2_bg" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#fff;strokeColor=#eee;" value="" vertex="1">
+          <mxGeometry height="80" width="580" x="180" y="335" as="geometry" />
+        </mxCell>
+        <mxCell id="ci2_img" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#f5f5f5;strokeColor=#ddd;fontSize=8;fontColor=#999;" value="[Img]" vertex="1">
+          <mxGeometry height="55" width="55" x="195" y="345" as="geometry" />
+        </mxCell>
+        <mxCell id="ci2_name" parent="1" style="text;html=1;align=left;verticalAlign=top;resizable=0;points=[];strokeColor=none;fillColor=none;fontSize=11;fontStyle=1;" value="Cat Scratching Post" vertex="1">
+          <mxGeometry height="18" width="160" x="260" y="350" as="geometry" />
+        </mxCell>
+        <mxCell id="ci2_var" parent="1" style="text;html=1;align=left;verticalAlign=top;resizable=0;points=[];strokeColor=none;fillColor=none;fontSize=9;fontColor=#888;" value="Variant: Medium" vertex="1">
+          <mxGeometry height="15" width="100" x="260" y="370" as="geometry" />
+        </mxCell>
+        <mxCell id="ci2_price" parent="1" style="text;html=1;align=center;verticalAlign=middle;resizable=0;points=[];strokeColor=none;fillColor=none;fontSize=11;" value="Rs. 2,800" vertex="1">
+          <mxGeometry height="20" width="90" x="425" y="360" as="geometry" />
+        </mxCell>
+        <mxCell id="ci2_qty" parent="1" style="text;html=1;align=center;verticalAlign=middle;resizable=0;points=[];strokeColor=none;fillColor=none;fontSize=11;" value="- 1 +" vertex="1">
+          <mxGeometry height="20" width="60" x="530" y="360" as="geometry" />
+        </mxCell>
+        <mxCell id="ci2_sub" parent="1" style="text;html=1;align=center;verticalAlign=middle;resizable=0;points=[];strokeColor=none;fillColor=none;fontSize=11;fontStyle=1;" value="Rs. 2,800" vertex="1">
+          <mxGeometry height="20" width="90" x="610" y="360" as="geometry" />
+        </mxCell>
+        <mxCell id="ci2_del" parent="1" style="text;html=1;align=center;verticalAlign=middle;resizable=0;points=[];strokeColor=none;fillColor=none;fontSize=10;fontColor=#b85450;fontStyle=4;" value="Remove" vertex="1">
+          <mxGeometry height="20" width="50" x="705" y="360" as="geometry" />
+        </mxCell>
+        <mxCell id="ci3_bg" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#fff;strokeColor=#eee;" value="" vertex="1">
+          <mxGeometry height="80" width="580" x="180" y="420" as="geometry" />
+        </mxCell>
+        <mxCell id="ci3_img" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#f5f5f5;strokeColor=#ddd;fontSize=8;fontColor=#999;" value="[Img]" vertex="1">
+          <mxGeometry height="55" width="55" x="195" y="430" as="geometry" />
+        </mxCell>
+        <mxCell id="ci3_name" parent="1" style="text;html=1;align=left;verticalAlign=top;resizable=0;points=[];strokeColor=none;fillColor=none;fontSize=11;fontStyle=1;" value="Pet Shampoo 500ml" vertex="1">
+          <mxGeometry height="18" width="160" x="260" y="435" as="geometry" />
+        </mxCell>
+        <mxCell id="ci3_price" parent="1" style="text;html=1;align=center;verticalAlign=middle;resizable=0;points=[];strokeColor=none;fillColor=none;fontSize=11;" value="Rs. 1,200" vertex="1">
+          <mxGeometry height="20" width="90" x="425" y="445" as="geometry" />
+        </mxCell>
+        <mxCell id="ci3_qty" parent="1" style="text;html=1;align=center;verticalAlign=middle;resizable=0;points=[];strokeColor=none;fillColor=none;fontSize=11;" value="- 1 +" vertex="1">
+          <mxGeometry height="20" width="60" x="530" y="445" as="geometry" />
+        </mxCell>
+        <mxCell id="ci3_sub" parent="1" style="text;html=1;align=center;verticalAlign=middle;resizable=0;points=[];strokeColor=none;fillColor=none;fontSize=11;fontStyle=1;" value="Rs. 1,200" vertex="1">
+          <mxGeometry height="20" width="90" x="610" y="445" as="geometry" />
+        </mxCell>
+        <mxCell id="ci3_del" parent="1" style="text;html=1;align=center;verticalAlign=middle;resizable=0;points=[];strokeColor=none;fillColor=none;fontSize=10;fontColor=#b85450;fontStyle=4;" value="Remove" vertex="1">
+          <mxGeometry height="20" width="50" x="705" y="445" as="geometry" />
+        </mxCell>
+        <mxCell id="summary_box" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#fff;strokeColor=#ccc;" value="" vertex="1">
+          <mxGeometry height="310" width="230" x="790" y="210" as="geometry" />
+        </mxCell>
+        <mxCell id="sum_title" parent="1" style="text;html=1;align=center;verticalAlign=middle;resizable=0;points=[];strokeColor=none;fillColor=none;fontSize=14;fontStyle=1;" value="Order Summary" vertex="1">
+          <mxGeometry height="25" width="150" x="830" y="220" as="geometry" />
+        </mxCell>
+        <mxCell id="sum_div1" parent="1" style="line;strokeColor=#eee;html=1;" value="" vertex="1">
+          <mxGeometry height="1" width="200" x="805" y="250" as="geometry" />
+        </mxCell>
+        <mxCell id="sum_sub_l" parent="1" style="text;html=1;align=left;verticalAlign=middle;resizable=0;points=[];strokeColor=none;fillColor=none;fontSize=11;" value="Subtotal:" vertex="1">
+          <mxGeometry height="20" width="80" x="810" y="265" as="geometry" />
+        </mxCell>
+        <mxCell id="sum_sub_v" parent="1" style="text;html=1;align=right;verticalAlign=middle;resizable=0;points=[];strokeColor=none;fillColor=none;fontSize=11;" value="Rs. 13,000.00" vertex="1">
+          <mxGeometry height="20" width="105" x="900" y="265" as="geometry" />
+        </mxCell>
+        <mxCell id="sum_del_l" parent="1" style="text;html=1;align=left;verticalAlign=middle;resizable=0;points=[];strokeColor=none;fillColor=none;fontSize=11;" value="Delivery:" vertex="1">
+          <mxGeometry height="20" width="80" x="810" y="290" as="geometry" />
+        </mxCell>
+        <mxCell id="sum_del_v" parent="1" style="text;html=1;align=right;verticalAlign=middle;resizable=0;points=[];strokeColor=none;fillColor=none;fontSize=11;" value="Rs. 350.00" vertex="1">
+          <mxGeometry height="20" width="105" x="900" y="290" as="geometry" />
+        </mxCell>
+        <mxCell id="coupon_label" parent="1" style="text;html=1;align=left;verticalAlign=middle;resizable=0;points=[];strokeColor=none;fillColor=none;fontSize=10;fontColor=#666;" value="Coupon Code:" vertex="1">
+          <mxGeometry height="18" width="90" x="810" y="325" as="geometry" />
+        </mxCell>
+        <mxCell id="coupon_input" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#fff;strokeColor=#ccc;fontSize=9;align=left;spacingLeft=5;" value="Enter code" vertex="1">
+          <mxGeometry height="25" width="120" x="810" y="345" as="geometry" />
+        </mxCell>
+        <mxCell id="coupon_btn" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#d5e8d4;strokeColor=#82b366;fontSize=9;fontStyle=1;" value="Apply" vertex="1">
+          <mxGeometry height="25" width="60" x="940" y="345" as="geometry" />
+        </mxCell>
+        <mxCell id="sum_div2" parent="1" style="line;strokeColor=#333;html=1;" value="" vertex="1">
+          <mxGeometry height="1" width="200" x="805" y="385" as="geometry" />
+        </mxCell>
+        <mxCell id="sum_tot_l" parent="1" style="text;html=1;align=left;verticalAlign=middle;resizable=0;points=[];strokeColor=none;fillColor=none;fontSize=14;fontStyle=1;" value="Total:" vertex="1">
+          <mxGeometry height="25" width="60" x="810" y="395" as="geometry" />
+        </mxCell>
+        <mxCell id="sum_tot_v" parent="1" style="text;html=1;align=right;verticalAlign=middle;resizable=0;points=[];strokeColor=none;fillColor=none;fontSize=14;fontStyle=1;fontColor=#b85450;" value="Rs. 13,350.00" vertex="1">
+          <mxGeometry height="25" width="125" x="880" y="395" as="geometry" />
+        </mxCell>
+        <mxCell id="checkout_btn" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#f8cecc;strokeColor=#b85450;fontSize=13;fontStyle=1;" value="Proceed to Checkout" vertex="1">
+          <mxGeometry height="45" width="190" x="810" y="440" as="geometry" />
+        </mxCell>
+        <mxCell id="continue_btn" parent="1" style="text;html=1;align=center;verticalAlign=middle;resizable=0;points=[];strokeColor=none;fillColor=none;fontSize=10;fontColor=#6c8ebf;fontStyle=4;" value="Continue Shopping" vertex="1">
+          <mxGeometry height="18" width="110" x="855" y="492" as="geometry" />
+        </mxCell>
+        <mxCell id="footer_bg" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#333333;strokeColor=#333333;" value="" vertex="1">
+          <mxGeometry height="60" width="900" x="150" y="550" as="geometry" />
+        </mxCell>
+        <mxCell id="ft_text" parent="1" style="text;html=1;align=center;verticalAlign=middle;resizable=0;points=[];strokeColor=none;fillColor=none;fontSize=10;fontColor=#cccccc;" value="© 2026 PetCare. All rights reserved." vertex="1">
+          <mxGeometry height="25" width="300" x="420" y="567" as="geometry" />
+        </mxCell>
+        <mxCell id="ann_title" parent="1" style="text;html=1;align=left;verticalAlign=top;resizable=0;points=[];strokeColor=none;fillColor=none;fontSize=10;fontStyle=3;fontColor=#0000ff;" value="Annotations:" vertex="1">
+          <mxGeometry height="20" width="100" x="150" y="640" as="geometry" />
+        </mxCell>
+        <mxCell id="ann1" parent="1" style="text;html=1;align=left;verticalAlign=top;resizable=0;points=[];strokeColor=none;fillColor=none;fontSize=9;fontColor=#0000ff;" value="1. Cart items table: Product image, name, variant, price, quantity selector, subtotal, remove button&lt;br&gt;2. Quantity can be adjusted with +/- buttons (updates subtotal in real-time)&lt;br&gt;3. Order Summary sidebar: Subtotal, Delivery fee, Coupon code input, Total&lt;br&gt;4. Proceed to Checkout button leads to WF05 (Checkout page)&lt;br&gt;5. Continue Shopping link returns to Shop page (WF02)" vertex="1">
+          <mxGeometry height="80" width="550" x="150" y="660" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>

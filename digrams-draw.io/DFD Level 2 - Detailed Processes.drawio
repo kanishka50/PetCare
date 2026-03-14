@@ -1,0 +1,471 @@
+<mxfile host="app.diagrams.net" agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/145.0.0.0 Safari/537.36 Edg/145.0.0.0" version="29.6.1">
+  <diagram name="Page-1" id="wTfRqndjX66eZX1EKlRO">
+    <mxGraphModel dx="2983" dy="1683" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="850" pageHeight="1100" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="fYRDKHA4FCvSfE2HHVuJ-78" parent="1" style="rounded=1;whiteSpace=wrap;arcSize=50;strokeWidth=2;" value="Customer" vertex="1">
+          <mxGeometry height="39" width="93" x="743" y="20" as="geometry" />
+        </mxCell>
+        <mxCell id="fYRDKHA4FCvSfE2HHVuJ-79" parent="1" style="rounded=1;whiteSpace=wrap;arcSize=50;strokeWidth=2;" value="Veterinarian" vertex="1">
+          <mxGeometry height="39" width="113" x="1597" y="761" as="geometry" />
+        </mxCell>
+        <mxCell id="fYRDKHA4FCvSfE2HHVuJ-80" parent="1" style="rounded=1;whiteSpace=wrap;arcSize=50;strokeWidth=2;" value="Cashier" vertex="1">
+          <mxGeometry height="39" width="77" x="823" y="913" as="geometry" />
+        </mxCell>
+        <mxCell id="fYRDKHA4FCvSfE2HHVuJ-81" parent="1" style="rounded=1;whiteSpace=wrap;arcSize=50;strokeWidth=2;" value="Pharmacy Staff" vertex="1">
+          <mxGeometry height="39" width="133" x="923" y="1614" as="geometry" />
+        </mxCell>
+        <mxCell id="fYRDKHA4FCvSfE2HHVuJ-82" parent="1" style="rounded=1;whiteSpace=wrap;arcSize=50;strokeWidth=2;" value="Stripe" vertex="1">
+          <mxGeometry height="39" width="67" x="529" y="913" as="geometry" />
+        </mxCell>
+        <mxCell id="fYRDKHA4FCvSfE2HHVuJ-83" parent="1" style="whiteSpace=wrap;strokeWidth=2;" value="3.1&#xa;    Manage Cart" vertex="1">
+          <mxGeometry height="78" width="149" x="232" y="133" as="geometry" />
+        </mxCell>
+        <mxCell id="fYRDKHA4FCvSfE2HHVuJ-84" parent="1" style="whiteSpace=wrap;strokeWidth=2;" value="3.2&#xa;    Validate Stock" vertex="1">
+          <mxGeometry height="78" width="162" x="20" y="437" as="geometry" />
+        </mxCell>
+        <mxCell id="fYRDKHA4FCvSfE2HHVuJ-85" parent="1" style="whiteSpace=wrap;strokeWidth=2;" value="3.3&#xa;    Create Order" vertex="1">
+          <mxGeometry height="78" width="154" x="296" y="589" as="geometry" />
+        </mxCell>
+        <mxCell id="fYRDKHA4FCvSfE2HHVuJ-86" parent="1" style="whiteSpace=wrap;strokeWidth=2;" value="3.4&#xa;    Process Payment" vertex="1">
+          <mxGeometry height="78" width="179" x="649" y="741" as="geometry" />
+        </mxCell>
+        <mxCell id="fYRDKHA4FCvSfE2HHVuJ-87" parent="1" style="whiteSpace=wrap;strokeWidth=2;" value="5.1&#xa;    Select Vet and Date" vertex="1">
+          <mxGeometry height="78" width="201" x="693" y="133" as="geometry" />
+        </mxCell>
+        <mxCell id="fYRDKHA4FCvSfE2HHVuJ-88" parent="1" style="whiteSpace=wrap;strokeWidth=2;" value="5.2&#xa;    Assign Queue" vertex="1">
+          <mxGeometry height="78" width="154" x="1831" y="133" as="geometry" />
+        </mxCell>
+        <mxCell id="fYRDKHA4FCvSfE2HHVuJ-89" parent="1" style="whiteSpace=wrap;strokeWidth=2;" value="5.3&#xa;    Confirm Booking" vertex="1">
+          <mxGeometry height="78" width="177" x="1002" y="285" as="geometry" />
+        </mxCell>
+        <mxCell id="fYRDKHA4FCvSfE2HHVuJ-90" parent="1" style="whiteSpace=wrap;strokeWidth=2;" value="6.1&#xa;    View Patient" vertex="1">
+          <mxGeometry height="78" width="150" x="1804" y="589" as="geometry" />
+        </mxCell>
+        <mxCell id="fYRDKHA4FCvSfE2HHVuJ-91" parent="1" style="whiteSpace=wrap;strokeWidth=2;" value="6.2&#xa;    Add Services" vertex="1">
+          <mxGeometry height="78" width="150" x="1252" y="893" as="geometry" />
+        </mxCell>
+        <mxCell id="fYRDKHA4FCvSfE2HHVuJ-92" parent="1" style="whiteSpace=wrap;strokeWidth=2;" value="6.3&#xa;    Record Vaccination" vertex="1">
+          <mxGeometry height="78" width="196" x="1005" y="893" as="geometry" />
+        </mxCell>
+        <mxCell id="fYRDKHA4FCvSfE2HHVuJ-93" parent="1" style="whiteSpace=wrap;strokeWidth=2;" value="6.4&#xa;    Complete Consultation" vertex="1">
+          <mxGeometry height="78" width="224" x="1944" y="893" as="geometry" />
+        </mxCell>
+        <mxCell id="fYRDKHA4FCvSfE2HHVuJ-94" parent="1" style="whiteSpace=wrap;strokeWidth=2;" value="7.1&#xa;    Select Medicines" vertex="1">
+          <mxGeometry height="78" width="179" x="1613" y="893" as="geometry" />
+        </mxCell>
+        <mxCell id="fYRDKHA4FCvSfE2HHVuJ-95" parent="1" style="whiteSpace=wrap;strokeWidth=2;" value="7.2&#xa;    Set Dosage" vertex="1">
+          <mxGeometry height="78" width="138" x="997" y="1045" as="geometry" />
+        </mxCell>
+        <mxCell id="fYRDKHA4FCvSfE2HHVuJ-96" parent="1" style="whiteSpace=wrap;strokeWidth=2;" value="7.3&#xa;    Save Prescription" vertex="1">
+          <mxGeometry height="78" width="183" x="974" y="1197" as="geometry" />
+        </mxCell>
+        <mxCell id="fYRDKHA4FCvSfE2HHVuJ-97" parent="1" style="whiteSpace=wrap;strokeWidth=2;" value="8.1&#xa;    Verify Payment" vertex="1">
+          <mxGeometry height="78" width="168" x="906" y="1462" as="geometry" />
+        </mxCell>
+        <mxCell id="fYRDKHA4FCvSfE2HHVuJ-98" parent="1" style="whiteSpace=wrap;strokeWidth=2;" value="8.2&#xa;    Pick Medicines" vertex="1">
+          <mxGeometry height="78" width="164" x="832" y="1727" as="geometry" />
+        </mxCell>
+        <mxCell id="fYRDKHA4FCvSfE2HHVuJ-99" parent="1" style="whiteSpace=wrap;strokeWidth=2;" value="8.3&#xa;    Update Stock" vertex="1">
+          <mxGeometry height="78" width="155" x="1476" y="1879" as="geometry" />
+        </mxCell>
+        <mxCell id="fYRDKHA4FCvSfE2HHVuJ-100" parent="1" style="strokeWidth=2;shape=process;whiteSpace=wrap;size=0.04;" value="D2 | Products" vertex="1">
+          <mxGeometry height="39" width="129" x="247" y="761" as="geometry" />
+        </mxCell>
+        <mxCell id="fYRDKHA4FCvSfE2HHVuJ-101" parent="1" style="strokeWidth=2;shape=process;whiteSpace=wrap;size=0.04;" value="D3 | Orders" vertex="1">
+          <mxGeometry height="39" width="115" x="194" y="913" as="geometry" />
+        </mxCell>
+        <mxCell id="fYRDKHA4FCvSfE2HHVuJ-102" parent="1" style="strokeWidth=2;shape=process;whiteSpace=wrap;size=0.04;" value="D4 | Appointments" vertex="1">
+          <mxGeometry height="39" width="165" x="1825" y="457" as="geometry" />
+        </mxCell>
+        <mxCell id="fYRDKHA4FCvSfE2HHVuJ-103" parent="1" style="strokeWidth=2;shape=process;whiteSpace=wrap;size=0.04;" value="D5 | Pets" vertex="1">
+          <mxGeometry height="39" width="97" x="2456" y="20" as="geometry" />
+        </mxCell>
+        <mxCell id="fYRDKHA4FCvSfE2HHVuJ-104" parent="1" style="strokeWidth=2;shape=process;whiteSpace=wrap;size=0.04;" value="D6 | Prescriptions" vertex="1">
+          <mxGeometry height="39" width="159" x="986" y="1349" as="geometry" />
+        </mxCell>
+        <mxCell id="fYRDKHA4FCvSfE2HHVuJ-105" parent="1" style="strokeWidth=2;shape=process;whiteSpace=wrap;size=0.04;" value="D7 | Medicines" vertex="1">
+          <mxGeometry height="39" width="137" x="1570" y="2031" as="geometry" />
+        </mxCell>
+        <mxCell id="fYRDKHA4FCvSfE2HHVuJ-106" parent="1" style="strokeWidth=2;shape=process;whiteSpace=wrap;size=0.04;" value="D9 | Cart" vertex="1">
+          <mxGeometry height="39" width="98" x="52" y="305" as="geometry" />
+        </mxCell>
+        <mxCell id="fYRDKHA4FCvSfE2HHVuJ-107" parent="1" style="strokeWidth=2;shape=process;whiteSpace=wrap;size=0.04;" value="D10 | Vet Schedules" vertex="1">
+          <mxGeometry height="39" width="175" x="127" y="20" as="geometry" />
+        </mxCell>
+        <mxCell id="fYRDKHA4FCvSfE2HHVuJ-108" parent="1" style="strokeWidth=2;shape=process;whiteSpace=wrap;size=0.04;" value="D11 | Services" vertex="1">
+          <mxGeometry height="39" width="134" x="1014" y="761" as="geometry" />
+        </mxCell>
+        <mxCell id="fYRDKHA4FCvSfE2HHVuJ-109" parent="1" style="strokeWidth=2;shape=process;whiteSpace=wrap;size=0.04;" value="D12 | Vaccinations" vertex="1">
+          <mxGeometry height="39" width="164" x="1184" y="1065" as="geometry" />
+        </mxCell>
+        <mxCell id="fYRDKHA4FCvSfE2HHVuJ-110" edge="1" parent="1" source="fYRDKHA4FCvSfE2HHVuJ-78" style="curved=1;startArrow=none;endArrow=block;exitX=0;exitY=0.64;entryX=0.5;entryY=0;rounded=0;" target="fYRDKHA4FCvSfE2HHVuJ-83" value="Add Item">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="306" y="96" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="fYRDKHA4FCvSfE2HHVuJ-111" edge="1" parent="1" source="fYRDKHA4FCvSfE2HHVuJ-83" style="curved=1;startArrow=block;endArrow=block;exitX=0;exitY=0.85;entryX=0.5;entryY=-0.01;rounded=0;" target="fYRDKHA4FCvSfE2HHVuJ-106" value="Cart Data">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="101" y="248" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="fYRDKHA4FCvSfE2HHVuJ-112" edge="1" parent="1" source="fYRDKHA4FCvSfE2HHVuJ-100" style="curved=1;startArrow=none;endArrow=block;exitX=1;exitY=0.01;entryX=1;entryY=0.77;rounded=0;" target="fYRDKHA4FCvSfE2HHVuJ-83" value="Product Info">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="572" y="704" />
+              <mxPoint x="572" y="248" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="fYRDKHA4FCvSfE2HHVuJ-113" edge="1" parent="1" source="fYRDKHA4FCvSfE2HHVuJ-106" style="curved=1;startArrow=none;endArrow=block;exitX=0.5;exitY=0.99;entryX=0.5;entryY=0;rounded=0;" target="fYRDKHA4FCvSfE2HHVuJ-84" value="Cart Items">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="fYRDKHA4FCvSfE2HHVuJ-114" edge="1" parent="1" source="fYRDKHA4FCvSfE2HHVuJ-100" style="curved=1;startArrow=none;endArrow=block;exitX=0.15;exitY=-0.01;entryX=0.61;entryY=1;rounded=0;" target="fYRDKHA4FCvSfE2HHVuJ-84" value="Stock Check">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="137" y="704" />
+              <mxPoint x="137" y="552" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="fYRDKHA4FCvSfE2HHVuJ-115" edge="1" parent="1" source="fYRDKHA4FCvSfE2HHVuJ-84" style="curved=1;startArrow=none;endArrow=block;exitX=0.39;exitY=1;entryX=0;entryY=0.26;rounded=0;" target="fYRDKHA4FCvSfE2HHVuJ-85" value="Validated Cart">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="65" y="552" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="fYRDKHA4FCvSfE2HHVuJ-116" edge="1" parent="1" source="fYRDKHA4FCvSfE2HHVuJ-78" style="curved=1;startArrow=none;endArrow=block;exitX=0.01;exitY=1;entryX=1;entryY=0.24;rounded=0;" target="fYRDKHA4FCvSfE2HHVuJ-85" value="Checkout">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="658" y="96" />
+              <mxPoint x="658" y="552" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="fYRDKHA4FCvSfE2HHVuJ-117" edge="1" parent="1" source="fYRDKHA4FCvSfE2HHVuJ-85" style="curved=1;startArrow=none;endArrow=block;exitX=0;exitY=0.85;entryX=0.29;entryY=-0.01;rounded=0;" target="fYRDKHA4FCvSfE2HHVuJ-101" value="Order Created">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="157" y="704" />
+              <mxPoint x="157" y="856" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="fYRDKHA4FCvSfE2HHVuJ-118" edge="1" parent="1" source="fYRDKHA4FCvSfE2HHVuJ-85" style="curved=1;startArrow=none;endArrow=block;exitX=0.29;exitY=1;entryX=0.5;entryY=-0.01;rounded=0;" target="fYRDKHA4FCvSfE2HHVuJ-100" value="Deduct Stock">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="309" y="704" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="fYRDKHA4FCvSfE2HHVuJ-119" edge="1" parent="1" source="fYRDKHA4FCvSfE2HHVuJ-85" style="curved=1;startArrow=none;endArrow=block;exitX=0.84;exitY=1;entryX=0;entryY=0.17;rounded=0;" target="fYRDKHA4FCvSfE2HHVuJ-86" value="Payment Request">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="475" y="704" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="fYRDKHA4FCvSfE2HHVuJ-120" edge="1" parent="1" source="fYRDKHA4FCvSfE2HHVuJ-86" style="curved=1;startArrow=none;endArrow=block;exitX=0;exitY=0.68;entryX=0.01;entryY=0.27;rounded=0;" target="fYRDKHA4FCvSfE2HHVuJ-82" value="Card Payment">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="262" y="856" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="fYRDKHA4FCvSfE2HHVuJ-121" edge="1" parent="1" source="fYRDKHA4FCvSfE2HHVuJ-82" style="curved=1;startArrow=none;endArrow=block;exitX=1.01;exitY=0.18;entryX=0.6;entryY=1;rounded=0;" target="fYRDKHA4FCvSfE2HHVuJ-86" value="Payment Result">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="773" y="856" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="fYRDKHA4FCvSfE2HHVuJ-122" edge="1" parent="1" source="fYRDKHA4FCvSfE2HHVuJ-86" style="curved=1;startArrow=none;endArrow=block;exitX=0;exitY=0.74;entryX=0.79;entryY=-0.01;rounded=0;" target="fYRDKHA4FCvSfE2HHVuJ-101" value="Update Status">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="382" y="856" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="fYRDKHA4FCvSfE2HHVuJ-123" edge="1" parent="1" source="fYRDKHA4FCvSfE2HHVuJ-86" style="curved=1;startArrow=none;endArrow=block;exitX=1;exitY=0.11;entryX=1;entryY=0.89;rounded=0;" target="fYRDKHA4FCvSfE2HHVuJ-78" value="Confirmation">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="963" y="704" />
+              <mxPoint x="963" y="96" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="fYRDKHA4FCvSfE2HHVuJ-124" edge="1" parent="1" source="fYRDKHA4FCvSfE2HHVuJ-78" style="curved=1;startArrow=none;endArrow=block;exitX=0.52;exitY=1;entryX=0.5;entryY=0;rounded=0;" target="fYRDKHA4FCvSfE2HHVuJ-87" value="Select Vet/Date">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="794" y="96" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="fYRDKHA4FCvSfE2HHVuJ-125" edge="1" parent="1" source="fYRDKHA4FCvSfE2HHVuJ-107" style="curved=1;startArrow=none;endArrow=block;exitX=0.5;exitY=1;entryX=0;entryY=0.33;rounded=0;" target="fYRDKHA4FCvSfE2HHVuJ-87" value="Availability">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="214" y="96" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="fYRDKHA4FCvSfE2HHVuJ-126" edge="1" parent="1" source="fYRDKHA4FCvSfE2HHVuJ-87" style="curved=1;startArrow=none;endArrow=block;exitX=1;exitY=0.37;entryX=1;entryY=0.59;rounded=0;" target="fYRDKHA4FCvSfE2HHVuJ-78" value="Available Slots">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="1560" y="96" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="fYRDKHA4FCvSfE2HHVuJ-127" edge="1" parent="1" source="fYRDKHA4FCvSfE2HHVuJ-78" style="curved=1;startArrow=none;endArrow=block;exitX=0.94;exitY=1;entryX=0;entryY=0.42;rounded=0;" target="fYRDKHA4FCvSfE2HHVuJ-88" value="Select Pet">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="907" y="96" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="fYRDKHA4FCvSfE2HHVuJ-128" edge="1" parent="1" source="fYRDKHA4FCvSfE2HHVuJ-103" style="curved=1;startArrow=none;endArrow=block;exitX=0.32;exitY=1;entryX=1;entryY=0.36;rounded=0;" target="fYRDKHA4FCvSfE2HHVuJ-88" value="Pet Data">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="2454" y="96" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="fYRDKHA4FCvSfE2HHVuJ-129" edge="1" parent="1" source="fYRDKHA4FCvSfE2HHVuJ-102" style="curved=1;startArrow=none;endArrow=block;exitX=1.01;exitY=0.09;entryX=1;entryY=0.69;rounded=0;" target="fYRDKHA4FCvSfE2HHVuJ-88" value="Existing Queue">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="2314" y="400" />
+              <mxPoint x="2314" y="248" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="fYRDKHA4FCvSfE2HHVuJ-130" edge="1" parent="1" source="fYRDKHA4FCvSfE2HHVuJ-88" style="curved=1;startArrow=none;endArrow=block;exitX=0;exitY=0.59;entryX=0.5;entryY=0;rounded=0;" target="fYRDKHA4FCvSfE2HHVuJ-89" value="Queue Number">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="1091" y="248" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="fYRDKHA4FCvSfE2HHVuJ-131" edge="1" parent="1" source="fYRDKHA4FCvSfE2HHVuJ-89" style="curved=1;startArrow=none;endArrow=block;exitX=0.5;exitY=1;entryX=0;entryY=0.29;rounded=0;" target="fYRDKHA4FCvSfE2HHVuJ-102" value="Store Booking">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="1091" y="400" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="fYRDKHA4FCvSfE2HHVuJ-132" edge="1" parent="1" source="fYRDKHA4FCvSfE2HHVuJ-89" style="curved=1;startArrow=none;endArrow=block;exitX=1;exitY=0.43;entryX=1;entryY=0.54;rounded=0;" target="fYRDKHA4FCvSfE2HHVuJ-78" value="Confirmation">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="2403" y="248" />
+              <mxPoint x="2403" y="96" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="fYRDKHA4FCvSfE2HHVuJ-133" edge="1" parent="1" source="fYRDKHA4FCvSfE2HHVuJ-102" style="curved=1;startArrow=none;endArrow=block;exitX=0;exitY=0.67;entryX=0;entryY=0.41;rounded=0;" target="fYRDKHA4FCvSfE2HHVuJ-90" value="Today Queue">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="1029" y="552" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="fYRDKHA4FCvSfE2HHVuJ-134" edge="1" parent="1" source="fYRDKHA4FCvSfE2HHVuJ-103" style="curved=1;startArrow=none;endArrow=block;exitX=0.5;exitY=1;entryX=1;entryY=0.38;rounded=0;" target="fYRDKHA4FCvSfE2HHVuJ-90" value="Pet History">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="2504" y="552" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="fYRDKHA4FCvSfE2HHVuJ-135" edge="1" parent="1" source="fYRDKHA4FCvSfE2HHVuJ-109" style="curved=1;startArrow=none;endArrow=block;exitX=1.01;exitY=0.32;entryX=1;entryY=0.73;rounded=0;" target="fYRDKHA4FCvSfE2HHVuJ-90" value="Vaccination History">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="2203" y="1008" />
+              <mxPoint x="2203" y="704" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="fYRDKHA4FCvSfE2HHVuJ-136" edge="1" parent="1" source="fYRDKHA4FCvSfE2HHVuJ-90" style="curved=1;startArrow=none;endArrow=block;exitX=0;exitY=0.82;entryX=0.5;entryY=-0.01;rounded=0;" target="fYRDKHA4FCvSfE2HHVuJ-79" value="Patient Info">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="1653" y="704" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="fYRDKHA4FCvSfE2HHVuJ-137" edge="1" parent="1" source="fYRDKHA4FCvSfE2HHVuJ-79" style="curved=1;startArrow=none;endArrow=block;exitX=0;exitY=0.78;entryX=0.33;entryY=0;rounded=0;" target="fYRDKHA4FCvSfE2HHVuJ-91" value="Services Performed">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="1279" y="856" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="fYRDKHA4FCvSfE2HHVuJ-138" edge="1" parent="1" source="fYRDKHA4FCvSfE2HHVuJ-108" style="curved=1;startArrow=none;endArrow=block;exitX=0.5;exitY=0.99;entryX=0;entryY=0.2;rounded=0;" target="fYRDKHA4FCvSfE2HHVuJ-91" value="Service Types">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="1081" y="856" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="fYRDKHA4FCvSfE2HHVuJ-139" edge="1" parent="1" source="fYRDKHA4FCvSfE2HHVuJ-91" style="curved=1;startArrow=none;endArrow=block;exitX=1;exitY=0.42;entryX=1.01;entryY=0.9;rounded=0;" target="fYRDKHA4FCvSfE2HHVuJ-102" value="Services Added">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="2302" y="856" />
+              <mxPoint x="2302" y="552" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="fYRDKHA4FCvSfE2HHVuJ-140" edge="1" parent="1" source="fYRDKHA4FCvSfE2HHVuJ-79" style="curved=1;startArrow=none;endArrow=block;exitX=0;exitY=0.95;entryX=1;entryY=0.2;rounded=0;" target="fYRDKHA4FCvSfE2HHVuJ-92" value="Vaccine Given">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="1417" y="856" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="fYRDKHA4FCvSfE2HHVuJ-141" edge="1" parent="1" source="fYRDKHA4FCvSfE2HHVuJ-92" style="curved=1;startArrow=none;endArrow=block;exitX=0.5;exitY=1;entryX=0.25;entryY=-0.01;rounded=0;" target="fYRDKHA4FCvSfE2HHVuJ-109" value="Record Vaccine">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="1104" y="1008" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="fYRDKHA4FCvSfE2HHVuJ-142" edge="1" parent="1" source="fYRDKHA4FCvSfE2HHVuJ-79" style="curved=1;startArrow=none;endArrow=block;exitX=0.2;exitY=0.99;entryX=0;entryY=0.3;rounded=0;" target="fYRDKHA4FCvSfE2HHVuJ-93" value="Complete">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="1522" y="856" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="fYRDKHA4FCvSfE2HHVuJ-143" edge="1" parent="1" source="fYRDKHA4FCvSfE2HHVuJ-93" style="curved=1;startArrow=none;endArrow=block;exitX=1;exitY=0.21;entryX=1.01;entryY=0.8;rounded=0;" target="fYRDKHA4FCvSfE2HHVuJ-102" value="Update Status">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="2426" y="856" />
+              <mxPoint x="2426" y="552" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="fYRDKHA4FCvSfE2HHVuJ-144" edge="1" parent="1" source="fYRDKHA4FCvSfE2HHVuJ-105" style="curved=1;startArrow=none;endArrow=block;exitX=0.84;exitY=0;entryX=0.71;entryY=1;rounded=0;" target="fYRDKHA4FCvSfE2HHVuJ-94" value="Medicine List">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="1775" y="1994" />
+              <mxPoint x="1775" y="1008" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="fYRDKHA4FCvSfE2HHVuJ-145" edge="1" parent="1" source="fYRDKHA4FCvSfE2HHVuJ-79" style="curved=1;startArrow=none;endArrow=block;exitX=0.61;exitY=0.99;entryX=0.5;entryY=0;rounded=0;" target="fYRDKHA4FCvSfE2HHVuJ-94" value="Select Meds">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="1702" y="856" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="fYRDKHA4FCvSfE2HHVuJ-146" edge="1" parent="1" source="fYRDKHA4FCvSfE2HHVuJ-94" style="curved=1;startArrow=none;endArrow=block;exitX=0.04;exitY=1;entryX=1;entryY=0.36;rounded=0;" target="fYRDKHA4FCvSfE2HHVuJ-95" value="Selected Meds">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="1543" y="1008" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="fYRDKHA4FCvSfE2HHVuJ-147" edge="1" parent="1" source="fYRDKHA4FCvSfE2HHVuJ-79" style="curved=1;startArrow=none;endArrow=block;exitX=0.98;exitY=0.99;entryX=1;entryY=0.42;rounded=0;" target="fYRDKHA4FCvSfE2HHVuJ-95" value="Dosage Info">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="1868" y="856" />
+              <mxPoint x="1868" y="1008" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="fYRDKHA4FCvSfE2HHVuJ-148" edge="1" parent="1" source="fYRDKHA4FCvSfE2HHVuJ-95" style="curved=1;startArrow=none;endArrow=block;exitX=0.5;exitY=1;entryX=0.5;entryY=0;rounded=0;" target="fYRDKHA4FCvSfE2HHVuJ-96" value="Prescription Data">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="fYRDKHA4FCvSfE2HHVuJ-149" edge="1" parent="1" source="fYRDKHA4FCvSfE2HHVuJ-96" style="curved=1;startArrow=none;endArrow=block;exitX=0.5;exitY=1;entryX=0.5;entryY=0;rounded=0;" target="fYRDKHA4FCvSfE2HHVuJ-104" value="Store Prescription">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="fYRDKHA4FCvSfE2HHVuJ-150" edge="1" parent="1" source="fYRDKHA4FCvSfE2HHVuJ-102" style="curved=1;startArrow=none;endArrow=block;exitX=0;exitY=0.71;entryX=1;entryY=0.25;rounded=0;" target="fYRDKHA4FCvSfE2HHVuJ-80" value="Bill Summary">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="1183" y="552" />
+              <mxPoint x="1183" y="856" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="fYRDKHA4FCvSfE2HHVuJ-151" edge="1" parent="1" source="fYRDKHA4FCvSfE2HHVuJ-80" style="curved=1;startArrow=none;endArrow=block;exitX=0.68;exitY=-0.01;entryX=1;entryY=0.99;rounded=0;" target="fYRDKHA4FCvSfE2HHVuJ-86" value="Payment Collected">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="915" y="856" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="fYRDKHA4FCvSfE2HHVuJ-152" edge="1" parent="1" source="fYRDKHA4FCvSfE2HHVuJ-86" style="curved=1;startArrow=none;endArrow=block;exitX=0.16;exitY=1;entryX=0;entryY=0.17;rounded=0;" target="fYRDKHA4FCvSfE2HHVuJ-80" value="Receipt">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="621" y="856" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="fYRDKHA4FCvSfE2HHVuJ-153" edge="1" parent="1" source="fYRDKHA4FCvSfE2HHVuJ-104" style="curved=1;startArrow=none;endArrow=block;exitX=0.34;exitY=1;entryX=0.5;entryY=0;rounded=0;" target="fYRDKHA4FCvSfE2HHVuJ-97" value="Prescription">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="990" y="1425" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="fYRDKHA4FCvSfE2HHVuJ-154" edge="1" parent="1" source="fYRDKHA4FCvSfE2HHVuJ-97" style="curved=1;startArrow=none;endArrow=block;exitX=0.5;exitY=1;entryX=0.5;entryY=0;rounded=0;" target="fYRDKHA4FCvSfE2HHVuJ-81" value="Verified">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="fYRDKHA4FCvSfE2HHVuJ-155" edge="1" parent="1" source="fYRDKHA4FCvSfE2HHVuJ-81" style="curved=1;startArrow=none;endArrow=block;exitX=0.31;exitY=1;entryX=0.5;entryY=0;rounded=0;" target="fYRDKHA4FCvSfE2HHVuJ-98" value="Pick Items">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="914" y="1690" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="fYRDKHA4FCvSfE2HHVuJ-156" edge="1" parent="1" source="fYRDKHA4FCvSfE2HHVuJ-105" style="curved=1;startArrow=none;endArrow=block;exitX=0;exitY=0.18;entryX=1;entryY=0.69;rounded=0;" target="fYRDKHA4FCvSfE2HHVuJ-98" value="Stock Info">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="1328" y="1994" />
+              <mxPoint x="1328" y="1842" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="fYRDKHA4FCvSfE2HHVuJ-157" edge="1" parent="1" source="fYRDKHA4FCvSfE2HHVuJ-98" style="curved=1;startArrow=none;endArrow=block;exitX=0.4;exitY=1;entryX=0;entryY=0.39;rounded=0;" target="fYRDKHA4FCvSfE2HHVuJ-99" value="Picked Items">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="881" y="1842" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="fYRDKHA4FCvSfE2HHVuJ-158" edge="1" parent="1" source="fYRDKHA4FCvSfE2HHVuJ-99" style="curved=1;startArrow=none;endArrow=block;exitX=0.5;exitY=1;entryX=0.29;entryY=0;rounded=0;" target="fYRDKHA4FCvSfE2HHVuJ-105" value="Deduct Stock">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="1553" y="1994" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="fYRDKHA4FCvSfE2HHVuJ-159" edge="1" parent="1" source="fYRDKHA4FCvSfE2HHVuJ-99" style="curved=1;startArrow=none;endArrow=block;exitX=0.59;exitY=0;entryX=1;entryY=0.72;rounded=0;" target="fYRDKHA4FCvSfE2HHVuJ-104" value="Update Status">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="1581" y="1842" />
+              <mxPoint x="1581" y="1425" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="fYRDKHA4FCvSfE2HHVuJ-160" edge="1" parent="1" source="fYRDKHA4FCvSfE2HHVuJ-99" style="curved=1;startArrow=none;endArrow=block;exitX=0.25;exitY=0;entryX=1;entryY=0.7;rounded=0;" target="fYRDKHA4FCvSfE2HHVuJ-81" value="Medicines">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="1478" y="1842" />
+              <mxPoint x="1478" y="1690" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
